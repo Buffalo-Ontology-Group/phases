@@ -7,11 +7,13 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/phases/imports/emro_import.owl>
-<http://purl.obolibrary.org/obo/phases/imports/2026-11-09/emro_import.owl>
+<http://purl.obolibrary.org/obo/phases/imports/2026-11-18/emro_import.owl>
 
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000015>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000502>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0000000>))
+Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0000001>))
+Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0000002>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0000003>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0003000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004000>))
@@ -20,11 +22,13 @@ Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004007>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004009>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004010>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004011>))
+Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004012>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004013>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004014>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004015>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004016>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004017>))
+Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004020>))
 Declaration(Class(<http://purl.obolibrary.org/obo/EMRO_0004021>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0002209>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003008>))
@@ -339,6 +343,30 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://pur
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/EMRO_0000000> "emotion response")
 SubClassOf(<http://purl.obolibrary.org/obo/EMRO_0000000> <http://purl.obolibrary.org/obo/GO_0007610>)
 
+# Class: <http://purl.obolibrary.org/obo/EMRO_0000001> (phenomenal cognitive experience)
+
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://dictionary.apa.org/consciousness") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/EMRO_0000001> "A cognitive process during which an organism is aware of something either internal or external to itself.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/EMRO_0000001> "phenomenal cognitive experience (EMRO)")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0000001> <https://orcid.org/0000-0001-9625-1899>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0000001> <https://orcid.org/0000-0001-9990-8331>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0000001> <https://orcid.org/0000-0002-0766-8455>)
+AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/EMRO_0000001> "2025-11-24T20:52:17Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.obolibrary.org/obo/EMRO_0000001> <http://purl.obolibrary.org/obo/emro.owl>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/EMRO_0000001> "phenomenal cognitive experience"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/EMRO_0000001> <http://purl.obolibrary.org/obo/GO_0050890>)
+
+# Class: <http://purl.obolibrary.org/obo/EMRO_0000002> (emotional experience)
+
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://dictionary.apa.org/feeling") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/EMRO_0000002> "A phenomenal cognitive experience evaluated as pleasant or unpleasant.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/EMRO_0000002> "emotional experience (EMRO)")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0000002> <https://orcid.org/0000-0001-9625-1899>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0000002> <https://orcid.org/0000-0001-9990-8331>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0000002> <https://orcid.org/0000-0002-0766-8455>)
+AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/EMRO_0000002> "2025-11-24T20:52:39Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.obolibrary.org/obo/EMRO_0000002> <http://purl.obolibrary.org/obo/emro.owl>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/EMRO_0000002> "emotional experience"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/EMRO_0000002> <http://purl.obolibrary.org/obo/EMRO_0000001>)
+
 # Class: <http://purl.obolibrary.org/obo/EMRO_0000003> (anxiety process)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/EMRO_0000003> "An emotion response process that is a response that occurs more distally in time or physical space with regard to threatening stimuli. Anxiety typically involves worrying about experiencing threats that could or will be experienced in the future.")
@@ -492,6 +520,25 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://pur
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/EMRO_0004011> "creativity")
 SubClassOf(<http://purl.obolibrary.org/obo/EMRO_0004011> <http://purl.obolibrary.org/obo/GO_0050890>)
 
+# Class: <http://purl.obolibrary.org/obo/EMRO_0004012> (stress process)
+
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://dictionary.apa.org/stress") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/EMRO_0004012> "An emotion response process that is a physiological or psychological response to internal or external stressors.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/EMRO_0004012> "stress process (EMRO)")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0004012> <https://orcid.org/0000-0001-6906-5548>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0004012> <https://orcid.org/0000-0001-9625-1899>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0004012> <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/EMRO_0004012> "2026-06-08T17:50:36Z"^^xsd:dateTime)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://purl.obolibrary.org/obo/EMRO_0004012> "Stress involves changes affecting nearly every system of the body, influencing how people feel and behave.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/EMRO_0004012> "psychological stress")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/EMRO_0004012> "state of stress")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.obolibrary.org/obo/EMRO_0004012> <http://purl.obolibrary.org/obo/emro.owl>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/EMRO_0004012> "stress process"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/EMRO_0004012> "http://purl.obolibrary.org/obo/GSSO_006346")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/EMRO_0004012> "http://purl.obolibrary.org/obo/NCIT_C35041")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/EMRO_0004012> "http://snomed.info/id/73595000")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/EMRO_0004012> "stress")
+SubClassOf(<http://purl.obolibrary.org/obo/EMRO_0004012> <http://purl.obolibrary.org/obo/EMRO_0000000>)
+
 # Class: <http://purl.obolibrary.org/obo/EMRO_0004013> (physically socially isolated)
 
 AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233527/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/EMRO_0004013> "A quality that charaterizes a person as being socially disengaged because there are not in physical proximity with other people.")
@@ -577,6 +624,18 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://pur
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/EMRO_0004017> "http://semanticscience.org/resource/SIO_000852")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/EMRO_0004017> "loneliness")
 SubClassOf(<http://purl.obolibrary.org/obo/EMRO_0004017> <http://purl.obolibrary.org/obo/EMRO_0000000>)
+
+# Class: <http://purl.obolibrary.org/obo/EMRO_0004020> (emotional downregulation process)
+
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850342/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/EMRO_0004020> "An emotion regulation process in which cognitive or behavioral strategies decrease the intensity, frequency, or duration of an emotion state.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/EMRO_0004020> "emotional downregulation process (EMRO)")
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0004020> <https://orcid.org/0000-0001-6906-5548>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/EMRO_0004020> <https://orcid.org/0000-0001-9625-1899>)
+AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/EMRO_0004020> "2026-10-12T14:37:28Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.obolibrary.org/obo/EMRO_0004020> <http://purl.obolibrary.org/obo/emro.owl>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/EMRO_0004020> "emotional downregulation process"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/EMRO_0004020> "emotional downregulation")
+SubClassOf(<http://purl.obolibrary.org/obo/EMRO_0004020> <http://purl.obolibrary.org/obo/EMRO_0000000>)
 
 # Class: <http://purl.obolibrary.org/obo/EMRO_0004021> (motivation)
 
