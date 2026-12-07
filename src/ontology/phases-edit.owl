@@ -278,7 +278,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000012> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0000021> (elective solitude)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000021> "A cognitive process characterized by intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000021> "A cognitive process of intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0000021> "elective solitude (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000021> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000021> <https://orcid.org/0000-0001-9625-1899>)
@@ -306,7 +306,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000022> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0000023> (ambient sociability)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000023> "A cognitive process characterized by retaining a sense of social presence without direct social engagement with others in a public or semi-public space."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000023> "A cognitive process of retaining a sense of social presence without direct social engagement with others in a public or semi-public space."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0000023> "ambient sociability (PHASES)"@en)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000023> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000023> <https://orcid.org/0000-0001-9625-1899>)
@@ -320,7 +320,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000023> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0000024> (healthy aging process)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000024> "A biological process that is realized in maintaining functional ability, emotional well-being, and social engagement in later life, relative to cultural and personal expectations.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000024> "A biological process in which functional ability, emotional well-being, and social engagement are maintained in later life, relative to cultural and personal expectations.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0000024> "healthy aging process (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000024> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000024> <https://orcid.org/0000-0001-9625-1899>)
@@ -351,7 +351,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000025> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0000027> (social detachment)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000027> "A cognitive process involving reduced motivation to engage in or maintain social relationships, often without distress or social fear."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000027> "A cognitive process of having reduced motivation to engage in or maintain social relationships, often without distress or social fear."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0000027> "social detachment (PHASES)"@en)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000027> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000027> <https://orcid.org/0000-0001-9625-1899>)
@@ -365,7 +365,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000027> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0000029> (solitude affinity)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000029> "A cognitive process characterized by seeking out and enjoying time spent alone for reflection, creativity, or restoration."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000029> "A cognitive process of seeking out and enjoying time spent alone for reflection, creativity, or restoration."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0000029> "solitude affinity (PHASES)"@en)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000029> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000029> <https://orcid.org/0000-0001-9625-1899>)
@@ -509,7 +509,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000046> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002000> (solitude process)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Oliveira, J., Guerra, S., Sousa, L., & Ribeiro, O. (2024). Solitude in old age: a scoping review of conceptualisations, associated factors and impacts. Aging & Mental Health, 29(2), 220–227. https://doi.org/10.1080/13607863.2024.2379408") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002000> "An emotion process characterized by being physical alone or in lacking social interactions, whether desired or not.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Oliveira, J., Guerra, S., Sousa, L., & Ribeiro, O. (2024). Solitude in old age: a scoping review of conceptualisations, associated factors and impacts. Aging & Mental Health, 29(2), 220–227. https://doi.org/10.1080/13607863.2024.2379408") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002000> "An emotion process of being physically alone or lacking social interaction, whether desired or not.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002000> "solitude process (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002000> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002000> <https://orcid.org/0000-0001-9625-1899>)
@@ -518,15 +518,16 @@ AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibra
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002000> "2025-02-05T17:49:47+00:00"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/PHASES_0002000> "aloneness")
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/PHASES_0002000> <http://purl.obolibrary.org/obo/PHASES_0002012>)
-AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PHASES_0002000> "Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie")
-AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PHASES_0002000> "What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment.")
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PHASES_0002000> "-Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie
+
+- What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0002000> "solitude process")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/PHASES_0002000> "solitude")
 SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002000> <http://purl.obolibrary.org/obo/EMRO_0000000>)
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002001> (gerotranscendence)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002001> "A cognitive process occurring in older adults that involves shifts in goals, values, and perspectives towards connections to past and future generations and in seeking coherence in one's life narrative."@en)
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002001> "A cognitive process in which an older adult’s goals, values, and perspectives shifts towards connections to past and future generations and in seeking coherence in one's life narrative."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002001> "gerotranscendence (PHASES)"@en)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002001> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002001> <https://orcid.org/0000-0001-9625-1899>)
@@ -618,15 +619,14 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002008> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002050> (hikikomori)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Teo AR, Gaw AC. Hikikomori, a Japanese culture-bound syndrome of social withdrawal?: A proposal for DSM-5. J Nerv Ment Dis. 2010 Jun;198(6):444-9. doi: 10.1097/NMD.0b013e3181e086b1. PMID: 20531124; PMCID: PMC4912003.
-https://pmc.ncbi.nlm.nih.gov/articles/PMC4912003/
-
-Kaneko, S. (2006). Japan’s ‘Socially Withdrawn Youths’ and Time Constraints in Japanese Society: Management and conceptualization of time in a support group for ‘hikikomori’: Management and conceptualization of time in a support group for ‘hikikomori’. Time & Society, 15(2-3), 233-249. https://doi.org/10.1177/0961463X06067034") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002050> "A social withdrawal process that is severe and refers to those who stay at home for a long period without taking part in any social activities, such as attending school, working, or socializing with friends.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Kaneko, S. (2006). Japan’s ‘Socially Withdrawn Youths’ and Time Constraints in Japanese Society: Management and conceptualization of time in a support group for ‘hikikomori’: Management and conceptualization of time in a support group for ‘hikikomori’. Time & Society, 15(2-3), 233-249. https://doi.org/10.1177/0961463X06067034") Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Teo AR, Gaw AC. Hikikomori, a Japanese culture-bound syndrome of social withdrawal?: A proposal for DSM-5. J Nerv Ment Dis. 2010 Jun;198(6):444-9. doi: 10.1097/NMD.0b013e3181e086b1. PMID: 20531124; PMCID: PMC4912003.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4912003/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002050> "A social withdrawal process of staying at home for a long period without taking part in any social activities, such as attending school, working, or socializing with friends."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002050> "hikikomori (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002050> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002050> <https://orcid.org/0000-0001-9625-1899>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002050> "2026-10-12T12:20:55Z"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/PHASES_0002050> <http://purl.obolibrary.org/obo/PHASES_0002012>)
+AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PHASES_0002050> "")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0002050> "hikikomori")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/PHASES_0002050> "http://id.nlm.nih.gov/mesh/C000711527")
 SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002050> <http://purl.obolibrary.org/obo/EMRO_0004016>)
@@ -647,7 +647,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002051> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002052> (preference for solitude trait characteristic)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002052> "A perference for solitude trait characteristic associated with a tendency to seek solitude over others’ company, regardless of the reasons for wanting time alone.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002052> "A personality trait characteristic associated with a tendency to seek solitude over others’ company, regardless of the reasons for wanting time alone.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/PHASES_0002052> "affinity for solitude")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002052> "preference for solitude trait characteristic (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002052> <https://orcid.org/0000-0001-6906-5548>)
@@ -660,7 +660,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002052> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002053> (aversion for solitude trait characteristic)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://www.sciencedirect.com/science/article/pii/S0191886909003183") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002053> "A personality trait characteristic characterized by an aversion to spending time alone.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://www.sciencedirect.com/science/article/pii/S0191886909003183") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002053> "A personality trait characteristic that consists of an aversion to spending time alone.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/PHASES_0002053> "aversion to aloneness")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002053> "aversion for solitude trait characteristic (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002053> <https://orcid.org/0000-0001-6906-5548>)
@@ -673,7 +673,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002053> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002054> (unsociability trait characteristic)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://www.sciencedirect.com/science/article/pii/S0732118X17301800") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002054> "A personality trait characteristic associated with a preference for solitude and solitary activities, characterized by an intrinsic motivation to spend time alone due to their positive appeal, rather than social fear, social-evaluation concerns, sadness, lethargy, a need for privacy, or avoidance of unpleasant social circumstances.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://www.sciencedirect.com/science/article/pii/S0732118X17301800") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002054> "A personality trait characteristic that consists of a preference for solitude and solitary activities, driven by an intrinsic motivation to spend time alone because of its positive appeal, rather than social fear, social-evaluation concerns, sadness, lethargy, a need for privacy, or avoidance of unpleasant social circumstances.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002054> "unsociability trait characteristic (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002054> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002054> <https://orcid.org/0000-0001-9625-1899>)
@@ -683,15 +683,15 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0002054> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/PHASES_0002054> "unsociability")
 SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002054> <http://purl.obolibrary.org/obo/EMRO_0004000>)
 
-# Class: <http://purl.obolibrary.org/obo/PHASES_0002056> (beliefs about solitude)
+# Class: <http://purl.obolibrary.org/obo/PHASES_0002056> (belief about solitude)
 
 AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://isr.umich.edu/news-events/news-releases/the-loneliness-paradox-being-alone-may-not-be-so-bad/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002056> "A cognitive process that shapes how people experience loneliness, demonstrating how their mindset about solitude influences whether it feels isolating or restorative.")
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002056> "beliefs about solitude (PHASES)"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002056> "belief about solitude (PHASES)"@en)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002056> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002056> <https://orcid.org/0000-0001-9625-1899>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002056> "2026-10-12T12:45:35Z"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/PHASES_0002056> <http://purl.obolibrary.org/obo/PHASES_0002012>)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0002056> "beliefs about solitude"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0002056> "belief about solitude"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002056> <http://purl.obolibrary.org/obo/GO_0050890>)
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002057> (positive solitude process)
@@ -709,7 +709,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002057> <http://purl.obolibra
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002058> (complete solitude process)
 
 AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Weinstein N, Hansen H, Nguyen TV. Definitions of Solitude in Everyday Life. Pers Soc Psychol Bull. 2023 Dec;49(12):1663-1678. doi: 10.1177/01461672221115941. Epub 2022 Sep 3. PMID: 36062325; PMCID: PMC10637102.
-https://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002058> "A solitude process involving both physical separation and inner focus.")
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002058> "A solitude process of being both physically separated from others and inwardly focused."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002058> "complete solitude (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002058> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002058> <https://orcid.org/0000-0001-9625-1899>)
@@ -732,7 +732,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002061> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002064> (solitude skill)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://psycnet.apa.org/fulltext/2022-13504-001.html") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002064> "A cognitive process involving navigating the domain of solitude and benefiting from time alone, which may require specific psychological resources or abilities.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://psycnet.apa.org/fulltext/2022-13504-001.html") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002064> "A cognitive process of navigating the domain of solitude and benefiting from time alone, which may require specific psychological resources or abilities.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002064> "solitude skill (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002064> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002064> "2026-10-12T14:21:52Z"^^xsd:dateTime)
@@ -742,7 +742,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002064> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002065> (solitude and social balance)
 
-AnnotationAssertion(Annotation(rdfs:comment "https://www.nature.com/articles/s41598-023-44507-7") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002065> "A cognitive process involving the balance between time spent in solitude and time spent socializing with others, influencing individual well-being.")
+AnnotationAssertion(Annotation(rdfs:comment "https://www.nature.com/articles/s41598-023-44507-7") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002065> "A cognitive process of balancing time spent in solitude and time spent socializing with others, influencing individual well-being.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002065> "solitude and social balance (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002065> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002065> "2026-10-12T14:22:28Z"^^xsd:dateTime)
@@ -778,7 +778,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002067> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002068> (me-time)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Rodriguez, M., & Campbell, S. W. (2025). From “isolation” to “me-time”: linguistic shifts enhance solitary experiences. Cognition and Emotion, 39(8), 1820–1840. https://doi.org/10.1080/02699931.2024.2445080") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002068> "A solitude process implying a positive experience that is deliberately chosen, during which individuals can do what they want to do.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Rodriguez, M., & Campbell, S. W. (2025). From “isolation” to “me-time”: linguistic shifts enhance solitary experiences. Cognition and Emotion, 39(8), 1820–1840. https://doi.org/10.1080/02699931.2024.2445080") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002068> "A solitude process of deliberately choosing to be alone and being able to do what one wants to do.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002068> "me-time (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002068> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002068> "2026-10-12T19:25:31Z"^^xsd:dateTime)
@@ -813,7 +813,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002070> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002075> (peer isolation process)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://journals.sagepub.com/doi/10.1177/0011128713501031") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002075> "A behavioral process characterized by limited friendship ties, a lack of stable, close friendships, and marginalization by peers.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://journals.sagepub.com/doi/10.1177/0011128713501031") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002075> "A behavioral process of having limited friendship ties, lacking stable, close friendships, and being marginalized by peers.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002075> "peer isolation process (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002075> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002075> "2026-10-19T18:39:43Z"^^xsd:dateTime)
@@ -857,7 +857,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002078> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002079> (enjoyment of solitude)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://onlinelibrary.wiley.com/doi/10.1111/jopy.12914") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002079> "An emotional experience characterized by finding pleasure in spending time alone.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://onlinelibrary.wiley.com/doi/10.1111/jopy.12914") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002079> "An emotional experience of finding pleasure in spending time alone.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002079> "enjoyment of solitude (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002079> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002079> "2026-11-18T15:22:32Z"^^xsd:dateTime)
@@ -866,7 +866,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002079> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002080> (peer victimization process)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://www.sciencedirect.com/science/article/pii/S1359178917302732") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002080> "A behavioral process involving the repeated and systematic abuse of power by one or more peers over a period of time, with the deliberate intention of causing injury or discomfort to another individual.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://www.sciencedirect.com/science/article/pii/S1359178917302732") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002080> "A behavioral process in which one or more peers repeatedly and systematically abuse their power over a period of time, with the deliberate intention of causing injury or discomfort to another individual."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002080> "peer victimization process (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002080> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002080> "2026-11-18T15:24:34Z"^^xsd:dateTime)
@@ -875,7 +875,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002080> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> (transcendence)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "A  cognitive process borne by an agent that is characterized by shifts in goals, values, and attachments towards connections with past and future generations, and by seeking coherence in one’s life narrative."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "A cognitive process of shifting goals, values, and attachments towards connections with past and future generations and of seeking coherence in one’s life narrative."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "transcendence (PHASES)"@en)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <https://orcid.org/0000-0001-9625-1899>)
