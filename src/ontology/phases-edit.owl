@@ -64,6 +64,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0000038>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0000039>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0000042>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0000046>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0000050>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0002000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0002001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0002003>))
@@ -94,7 +95,6 @@ Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0002077>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0002078>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0002079>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PHASES_0002080>))
-Declaration(Class(<http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050>))
 Declaration(Class(<http://purl.obolibrary.org/obo/phases.owl/PHASES_0000055>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/PHASES_0000016>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/PHASES_0000017>))
@@ -274,7 +274,7 @@ AnnotationAssertion(Annotation(<http://purl.org/dc/terms/source> "https://www.nc
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/PHASES_0000012> <http://purl.obolibrary.org/obo/PHASES_0002010>)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0000012> "self-transcendence"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/PHASES_0000012> "self-transcendence")
-SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000012> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050>)
+SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000012> <http://purl.obolibrary.org/obo/PHASES_0000050>)
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0000021> (elective solitude)
 
@@ -507,6 +507,20 @@ Each of the preceding factors are in principle common knowledge")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/PHASES_0000046> "social convention")
 SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000046> <http://purl.obolibrary.org/obo/IAO_0000033>)
 
+# Class: <http://purl.obolibrary.org/obo/PHASES_0000050> (transcendence)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0000050> "A cognitive process of shifting goals, values, and attachments towards connections with past and future generations and of seeking coherence in one’s life narrative."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0000050> "transcendence (PHASES)"@en)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000050> <https://orcid.org/0000-0001-6906-5548>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000050> <https://orcid.org/0000-0001-9625-1899>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000050> <https://orcid.org/0000-0002-1118-1738>)
+AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0000050> <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0000050> "2025-06-14T22:20:08Z")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/PHASES_0000050> <http://purl.obolibrary.org/obo/PHASES_0002010>)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0000050> "transcendence"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/PHASES_0000050> "transcendence")
+SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0000050> <http://purl.obolibrary.org/obo/GO_0050890>)
+
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002000> (solitude process)
 
 AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Oliveira, J., Guerra, S., Sousa, L., & Ribeiro, O. (2024). Solitude in old age: a scoping review of conceptualisations, associated factors and impacts. Aging & Mental Health, 29(2), 220–227. https://doi.org/10.1080/13607863.2024.2379408") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002000> "An emotion process of being physically alone or lacking social interaction, whether desired or not.")
@@ -527,7 +541,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002000> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002001> (gerotranscendence)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002001> "A cognitive process in which an older adult’s goals, values, and perspectives shifts towards connections to past and future generations and in seeking coherence in one's life narrative."@en)
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002001> "A cognitive process in which an older adult shifts their goals, values, and perspectives towards connections with past and future generations and seeks coherence in their life narrative."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002001> "gerotranscendence (PHASES)"@en)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002001> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002001> <https://orcid.org/0000-0001-9625-1899>)
@@ -626,7 +640,6 @@ AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibra
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002050> <https://orcid.org/0000-0001-9625-1899>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002050> "2026-10-12T12:20:55Z"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/PHASES_0002050> <http://purl.obolibrary.org/obo/PHASES_0002012>)
-AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/PHASES_0002050> "")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0002050> "hikikomori")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#closeMatch> <http://purl.obolibrary.org/obo/PHASES_0002050> "http://id.nlm.nih.gov/mesh/C000711527")
 SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002050> <http://purl.obolibrary.org/obo/EMRO_0004016>)
@@ -742,7 +755,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002064> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002065> (solitude and social balance)
 
-AnnotationAssertion(Annotation(rdfs:comment "https://www.nature.com/articles/s41598-023-44507-7") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002065> "A cognitive process of balancing time spent in solitude and time spent socializing with others, influencing individual well-being.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "https://www.nature.com/articles/s41598-023-44507-7") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002065> "A cognitive process of balancing time spent in solitude and time spent socializing with others, influencing individual well-being.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002065> "solitude and social balance (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002065> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002065> "2026-10-12T14:22:28Z"^^xsd:dateTime)
@@ -778,7 +791,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002067> <http://purl.obolibra
 
 # Class: <http://purl.obolibrary.org/obo/PHASES_0002068> (me-time)
 
-AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Rodriguez, M., & Campbell, S. W. (2025). From “isolation” to “me-time”: linguistic shifts enhance solitary experiences. Cognition and Emotion, 39(8), 1820–1840. https://doi.org/10.1080/02699931.2024.2445080") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002068> "A solitude process of deliberately choosing to be alone and being able to do what one wants to do.")
+AnnotationAssertion(Annotation(<http://purl.obolibrary.org/obo/IAO_0000119> "Rodriguez, M., & Campbell, S. W. (2025). From “isolation” to “me-time”: linguistic shifts enhance solitary experiences. Cognition and Emotion, 39(8), 1820–1840. https://doi.org/10.1080/02699931.2024.2445080") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PHASES_0002068> "A solitude process of deliberately choosing to be alone, during which an individual positively experiences being able to do what they want to do."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/PHASES_0002068> "me-time (PHASES)")
 AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/PHASES_0002068> <https://orcid.org/0000-0001-6906-5548>)
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002068> "2026-10-12T19:25:31Z"^^xsd:dateTime)
@@ -872,20 +885,6 @@ AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibra
 AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/PHASES_0002080> "2026-11-18T15:24:34Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PHASES_0002080> "peer victimization process"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/PHASES_0002080> <http://purl.obolibrary.org/obo/GO_0007610>)
-
-# Class: <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> (transcendence)
-
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "A cognitive process of shifting goals, values, and attachments towards connections with past and future generations and of seeking coherence in one’s life narrative."@en)
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000589> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "transcendence (PHASES)"@en)
-AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <https://orcid.org/0000-0001-6906-5548>)
-AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <https://orcid.org/0000-0001-9625-1899>)
-AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <https://orcid.org/0000-0002-1118-1738>)
-AnnotationAssertion(<http://purl.org/dc/terms/contributor> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <https://orcid.org/0009-0002-7282-0836>)
-AnnotationAssertion(<http://purl.org/dc/terms/created> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "2025-06-14T22:20:08Z")
-AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <http://purl.obolibrary.org/obo/PHASES_0002010>)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "transcendence"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#prefLabel> <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> "transcendence")
-SubClassOf(<http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050> <http://purl.obolibrary.org/obo/GO_0050890>)
 
 # Class: <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000055> (need for a sense of belonging to a community)
 
