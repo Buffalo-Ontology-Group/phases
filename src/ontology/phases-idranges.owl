@@ -85,3 +85,11 @@ Datatype: idrange:7
     
     EquivalentTo: 
         xsd:integer[>= 6000 , <= 6999]
+
+Datatype: idrange:8
+
+    Annotations:
+        allocatedto: "S. Clint Dowland"
+
+    EquivalentTo:
+        xsd:integer[>= 7000 , <= 7999]
