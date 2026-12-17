@@ -1,9 +1,9 @@
 ?x	?label
-_:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid42	
-_:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid52	
-_:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid58	
-_:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid65	
-_:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid78	
+_:Bec08099cX2Db471X2D455cX2D88c7X2D096296efa691genid46	
+_:Bec08099cX2Db471X2D455cX2D88c7X2D096296efa691genid56	
+_:Bec08099cX2Db471X2D455cX2D88c7X2D096296efa691genid62	
+_:Bec08099cX2Db471X2D455cX2D88c7X2D096296efa691genid69	
+_:Bec08099cX2Db471X2D455cX2D88c7X2D096296efa691genid83	
 <http://humanbehaviourchange.org/ontology/BCIO_003000>	"behaviour change intervention"
 <http://humanbehaviourchange.org/ontology/BCIO_006064>	"psychological need"
 <http://humanbehaviourchange.org/ontology/BCIO_028000>	"behaviour change intervention scenario plan"
@@ -22,7 +22,11 @@ _:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid78
 <http://purl.obolibrary.org/obo/BFO_0000020>	"specifically dependent continuant"
 <http://purl.obolibrary.org/obo/BFO_0000020>	"specifically dependent continuant"
 <http://purl.obolibrary.org/obo/BFO_0000031>	"generically dependent continuant"
+<http://purl.obolibrary.org/obo/GO_0003008>	"system process"
 <http://purl.obolibrary.org/obo/GO_0008150>	"biological_process"
+<http://purl.obolibrary.org/obo/GO_0032501>	"multicellular organismal process"
+<http://purl.obolibrary.org/obo/GO_0050877>	"nervous system process"
+<http://purl.obolibrary.org/obo/GO_0050890>	"cognition"
 <http://purl.obolibrary.org/obo/IAO_0000027>	"data item"
 <http://purl.obolibrary.org/obo/IAO_0000030>	"information content entity"
 <http://purl.obolibrary.org/obo/IAO_0000030>	"information content entity"
@@ -48,7 +52,7 @@ _:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid78
 <http://purl.obolibrary.org/obo/PHASES_0000008>	"psychological construct information content entity"
 <http://purl.obolibrary.org/obo/PHASES_0000009>	"psychoanalytic psychological identity construct information content entity"
 <http://purl.obolibrary.org/obo/PHASES_0000010>	"performative identity quality"
-<http://purl.obolibrary.org/obo/PHASES_0000012>	"self-transcendence disposition"
+<http://purl.obolibrary.org/obo/PHASES_0000012>	"self-transcendence"
 <http://purl.obolibrary.org/obo/PHASES_0000024>	"healthy aging process"
 <http://purl.obolibrary.org/obo/PHASES_0000025>	"successful aging construct information content entity"
 <http://purl.obolibrary.org/obo/PHASES_0000030>	"representational pattern quality"
@@ -58,12 +62,12 @@ _:B8b44c702X2D57f0X2D4060X2Da85aX2D88f83b8a137fgenid78
 <http://purl.obolibrary.org/obo/PHASES_0000038>	"narrative identity quality"
 <http://purl.obolibrary.org/obo/PHASES_0000039>	"ego identity quality"
 <http://purl.obolibrary.org/obo/PHASES_0000046>	"social convention directive information entity"
-<http://purl.obolibrary.org/obo/PHASES_0002001>	"gerotranscendence disposition"
+<http://purl.obolibrary.org/obo/PHASES_0000050>	"transcendence"
+<http://purl.obolibrary.org/obo/PHASES_0002001>	"gerotranscendence"
 <http://purl.obolibrary.org/obo/PHASES_0002004>	"theory information content entity"
 <http://purl.obolibrary.org/obo/PHASES_0002005>	"psychological theory"
 <http://purl.obolibrary.org/obo/PHASES_0002006>	"social convoy model"
 <http://purl.obolibrary.org/obo/PHASES_0002007>	"ego integrity theory (Erikson)"
 <http://purl.obolibrary.org/obo/PHASES_0002008>	"self-transcendence theory"
-<http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050>	"transcendence disposition"
 <http://purl.obolibrary.org/obo/phases.owl/PHASES_0000055>	"need for a sense of belonging to a community"
 <http://www.geneontology.org/formats/oboInOwl#Subset>	

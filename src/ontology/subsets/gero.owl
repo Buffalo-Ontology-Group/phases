@@ -15,7 +15,7 @@
      xmlns:Property="https://www.wikidata.org/wiki/Property:"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/phases/gero.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/phases/releases/2026-02-25/gero.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/phases/releases/2026-12-17/gero.owl"/>
         <terms:contributor rdf:resource="http://www.semanticweb.org/dbeera/ontologies/2025/10/untitled-ontology-76/0000-0001-7055-9158"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9189-9661"/>
@@ -30,7 +30,7 @@
 The Gerotranscendence Ontology is developed as a subset of (http://purl.obolibrary.org/obo/phases.owl). Issues and term requests can be submitted at (https://github.com/Buffalo-Ontology-Group/phases/issues)</terms:description>
         <terms:license>https://creativecommons.org/publicdomain/zero/1.0/</terms:license>
         <terms:title>Gerotranscendence Ontology</terms:title>
-        <owl:versionInfo>2026-02-25</owl:versionInfo>
+        <owl:versionInfo>2026-12-17</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -133,6 +133,12 @@ The Gerotranscendence Ontology is developed as a subset of (http://purl.obolibra
     <!-- http://purl.obolibrary.org/obo/IAO_0000412 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000412"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000589 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000589"/>
     
 
 
@@ -271,6 +277,12 @@ The Gerotranscendence Ontology is developed as a subset of (http://purl.obolibra
     <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#closeMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch"/>
     
 
 
@@ -908,6 +920,26 @@ The Gerotranscendence Ontology is developed as a subset of (http://purl.obolibra
     
 
 
+    <!-- http://purl.obolibrary.org/obo/GO_0003008 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0003008">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0032501"/>
+        <obo:IAO_0000115>A multicellular organismal process carried out by any of the organs or tissues in an organ system. An organ system is a regularly interacting or interdependent group of organs or tissues that work together to carry out a biological objective.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>organ system process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>GO:0003008</oboInOwl:id>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>system process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0003008"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A multicellular organismal process carried out by any of the organs or tissues in an organ system. An organ system is a regularly interacting or interdependent group of organs or tissues that work together to carry out a biological objective.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GOC:mtg_cardio</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/GO_0008150 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0008150">
@@ -935,6 +967,7 @@ The Gerotranscendence Ontology is developed as a subset of (http://purl.obolibra
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_yeast"/>
         <rdfs:comment>Note that, in addition to forming the root of the biological process ontology, this term is recommended for the annotation of gene products whose biological process is unknown. When this term is used for annotation, it indicates that no information was available about the biological process of the gene product annotated as of the date the annotation was made; the evidence code &apos;no data&apos; (ND), is used to indicate this.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://humanbehaviourchange.org/ontology/bcio.owl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
         <rdfs:label>biological_process</rdfs:label>
     </owl:Class>
     <owl:Axiom>
@@ -942,6 +975,89 @@ The Gerotranscendence Ontology is developed as a subset of (http://purl.obolibra
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
         <owl:annotatedTarget>A biological process is the execution of a genetically-encoded biological module or program. It consists of all the steps required to achieve the specific biological objective of the module. A biological process is accomplished by a particular set of molecular functions carried out by specific gene products (or macromolecular complexes), often in a highly regulated manner and in a particular temporal sequence.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:pdt</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0032501 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0032501">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0008150"/>
+        <obo:IAO_0000115>Any biological process, occurring at the level of a multicellular organism, pertinent to its function.</obo:IAO_0000115>
+        <obo:IAO_0000233 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://github.com/geneontology/go-ontology/issues/27189</obo:IAO_0000233>
+        <oboInOwl:created_by>jl</oboInOwl:created_by>
+        <oboInOwl:creation_date>2012-09-19T16:07:47Z</oboInOwl:creation_date>
+        <oboInOwl:hasAlternativeId>GO:0044707</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasAlternativeId>GO:0050874</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasExactSynonym>organismal physiological process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:hasRelatedSynonym>single-multicellular organism process</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:id>GO:0032501</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_pir"/>
+        <rdfs:comment>Note that this term is in the subset of terms that should not be used for direct gene product annotation. Instead, select a child term or, if no appropriate child term exists, please request a new term. Direct annotations to this term may be amended during annotation QC.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>multicellular organismal process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0032501"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Any biological process, occurring at the level of a multicellular organism, pertinent to its function.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GOC:curators</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:dph</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:isa_complete</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:tb</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0050877 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0050877">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0003008"/>
+        <obo:IAO_0000115>An organ system process carried out by any of the organs or tissues of the neurological system.</obo:IAO_0000115>
+        <obo:IAO_0000233 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://github.com/geneontology/go-ontology/issues/13824</obo:IAO_0000233>
+        <oboInOwl:hasExactSynonym>neurological system process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>neurophysiological process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:hasRelatedSynonym>pan-neural process</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:id>GO:0050877</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_agr"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_chembl"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_flybase_ribbon"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_generic"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_pir"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>nervous system process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0050877"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An organ system process carried out by any of the organs or tissues of the neurological system.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GOC:ai</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:mtg_cardio</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0050890 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0050890">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050877"/>
+        <obo:IAO_0000115>The operation of the mind by which an organism becomes aware of objects of thought or perception; it includes the mental activities associated with thinking, learning, and memory.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>Wikipedia:Cognition</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>GO:0050890</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_drosophila"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>cognition</rdfs:label>
+        <skos:prefLabel>cognitive process</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The operation of the mind by which an organism becomes aware of objects of thought or perception; it includes the mental activities associated with thinking, learning, and memory.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>ISBN:0721619908</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -1235,6 +1351,7 @@ objectives is a planned process.</obo:IAO_0000116>
         <terms:description>Reminiscence therapy is a psychosocial intervention for older adults, based on the concept that people review and reflect on significant personal past experiences to promote pleasure, better quality of life, and adaptability.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <rdfs:label xml:lang="en">reminiscence therapy process</rdfs:label>
+        <skos:closeMatch>http://snomed.info/id/228549005</skos:closeMatch>
         <skos:prefLabel>reminiscence therapy</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
@@ -1258,6 +1375,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000005">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000031"/>
+        <obo:IAO_0000115>A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity.</obo:IAO_0000115>
+        <obo:IAO_0000589>cognitive appraisal representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1265,8 +1384,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">cognitive appraisal representational pattern quality</rdfs:label>
-        <skos:definition>A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity.</skos:definition>
+        <rdfs:label>cognitive appraisal representational pattern quality</rdfs:label>
         <skos:prefLabel>appraisal quality</skos:prefLabel>
     </owl:Class>
     
@@ -1276,6 +1394,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000006">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000005"/>
+        <obo:IAO_0000115>A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves.</obo:IAO_0000115>
+        <obo:IAO_0000589>self-appraisal representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1283,8 +1403,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">self-appraisal representational pattern quality</rdfs:label>
-        <skos:definition xml:lang="en">A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves.</skos:definition>
+        <rdfs:label>self-appraisal representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1293,6 +1412,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000007">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000006"/>
+        <obo:IAO_0000115>A self-appraisal representational pattern quality consisting of an evaluation of the agent&apos;s capability to achieve objectives or satisfy desires.</obo:IAO_0000115>
+        <obo:IAO_0000589>self-efficacy representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1300,8 +1421,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">self-efficacy representational pattern quality</rdfs:label>
-        <skos:definition xml:lang="en">A self-appraisal representational pattern quality consisting of an evaluation of the agent&apos;s capability to achieve objectives or satisfy desires.</skos:definition>
+        <rdfs:label>self-efficacy representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1310,6 +1430,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000008">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <obo:IAO_0000115>An information content entity representing an abstract, unobservable, hypothetical entity inferred from postulated thoughts and observable behaviors, representing patterns of psychologically related phenomena.</obo:IAO_0000115>
+        <obo:IAO_0000589>psychological construct information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1317,9 +1439,15 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">psychological construct information content entity</rdfs:label>
-        <skos:prefLabel xml:lang="en">psychological construct</skos:prefLabel>
+        <rdfs:label>psychological construct information content entity</rdfs:label>
+        <skos:prefLabel>psychological construct</skos:prefLabel>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000008"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An information content entity representing an abstract, unobservable, hypothetical entity inferred from postulated thoughts and observable behaviors, representing patterns of psychologically related phenomena.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://www.sciencedirect.com/science/article/pii/S0160289624000266</obo:IAO_0000119>
+    </owl:Axiom>
     
 
 
@@ -1327,6 +1455,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000009">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000008"/>
+        <obo:IAO_0000115>A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego.</obo:IAO_0000115>
+        <obo:IAO_0000589>psychoanalytic psychological identity construct information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1334,8 +1464,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">psychoanalytic psychological identity construct information content entity</rdfs:label>
-        <skos:definition xml:lang="en">A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego.</skos:definition>
+        <rdfs:label>psychoanalytic psychological identity construct information content entity</rdfs:label>
         <skos:prefLabel>psychoanalytic psychological identity construct</skos:prefLabel>
     </owl:Class>
     
@@ -1345,6 +1474,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000010">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000036"/>
+        <obo:IAO_0000115>A personal identity quality formed as a result of the agent&apos;s performative behaviors as influencing and influenced by the formation of one&apos;s psychological identity.</obo:IAO_0000115>
+        <obo:IAO_0000589>performative identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1352,8 +1483,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">performative identity quality</rdfs:label>
-        <skos:definition xml:lang="en">A personal identity quality formed as a result of the agent&apos;s performative behaviors as influencing and influenced by the formation of one&apos;s psychological identity.</skos:definition>
+        <rdfs:label>performative identity quality</rdfs:label>
     </owl:Class>
     
 
@@ -1361,7 +1491,9 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
     <!-- http://purl.obolibrary.org/obo/PHASES_0000012 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000012">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000050"/>
+        <obo:IAO_0000115 xml:lang="en">A transcendence process that involves shifting one’s focus beyond the self toward broader existential, moral, or spiritual concerns, including care for others, connection with nature, or alignment with perceived universal values.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">self-transcendence (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1369,8 +1501,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <terms:description>Self-transcendence is a concept relevant to understanding how human beings attain or maintain well-being.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">self-transcendence disposition</rdfs:label>
-        <skos:definition xml:lang="en">A transcendence disposition that, if realized, is realized in shifting one’s focus beyond the self toward broader existential, moral, or spiritual concerns, including care for others, connection with nature, or alignment with perceived universal values.</skos:definition>
+        <rdfs:label xml:lang="en">self-transcendence</rdfs:label>
         <skos:prefLabel>self-transcendence</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
@@ -1386,6 +1517,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000024">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0008150"/>
+        <obo:IAO_0000115>A biological process in which functional ability, emotional well-being, and social engagement are maintained in later life, relative to cultural and personal expectations.</obo:IAO_0000115>
+        <obo:IAO_0000589>healthy aging process (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1394,8 +1527,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:description>Healthy aging is the process of preserving and enhancing one’s independence, physical and mental well-being, and overall quality of life. It involves the mental, emotional, and cognitive wellness.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">healthy aging process</rdfs:label>
-        <skos:definition xml:lang="en">A biological process that is realized in maintaining functional ability, emotional well-being, and social engagement in later life, relative to cultural and personal expectations.</skos:definition>
+        <rdfs:label>healthy aging process</rdfs:label>
         <skos:prefLabel>healthy aging</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
@@ -1411,6 +1543,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000025">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000008"/>
+        <obo:IAO_0000115>A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well.</obo:IAO_0000115>
+        <obo:IAO_0000589>successful aging construct information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1418,8 +1552,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">successful aging construct information content entity</rdfs:label>
-        <skos:definition xml:lang="en">A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well.</skos:definition>
+        <rdfs:label>successful aging construct information content entity</rdfs:label>
         <skos:prefLabel>successful aging construct</skos:prefLabel>
     </owl:Class>
     
@@ -1429,7 +1562,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000030">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
-        <obo:IAO_0000115 xml:lang="en">A quality that concretizes some information content entity.</obo:IAO_0000115>
+        <obo:IAO_0000115>A quality that concretizes some information content entity.</obo:IAO_0000115>
+        <obo:IAO_0000589>representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1438,7 +1572,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:description>A quality that represents something information content entity, made up of different parts arranged in a certain way to form a whole, and is a characteristic of something, whether it’s physical or abstract.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">representational pattern quality</rdfs:label>
+        <rdfs:label>representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1448,6 +1582,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000031">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000032"/>
         <obo:IAO_0000115>A mental representational pattern quality that has mind-to-world direction of fit.</obo:IAO_0000115>
+        <obo:IAO_0000589>cognitive representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1456,7 +1591,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:description>A mental representation that represents an information content entity, made up of different parts arranged in a specific way to form a whole, and is a characteristic of something, physical or abstract, invovling skills involved in tasks related to perception, learning, memory, understanding, awareness, reasoning, judgment, intuition, and language.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">cognitive representational pattern quality</rdfs:label>
+        <rdfs:label>cognitive representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1465,7 +1600,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000032">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000030"/>
-        <obo:IAO_0000115 xml:lang="en">A representational pattern quality that specifically depends on the cognitive system of its bearer.</obo:IAO_0000115>
+        <obo:IAO_0000115>A representational pattern quality that specifically depends on the cognitive system of its bearer.</obo:IAO_0000115>
+        <obo:IAO_0000589>mental representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1474,7 +1610,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:description>A hypothetical entity representing a perception, thought, memory, or something similar during mental processes, made up of separate parts arranged in a way that forms a whole, and being a characteristic of something, whether physical or abstract.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">mental representational pattern quality</rdfs:label>
+        <rdfs:label>mental representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1483,7 +1619,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000036">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000075"/>
-        <obo:IAO_0000115 xml:lang="en">A mental quality that is defined by (a) a set of physical, psychological, and interpersonal characteristics that is not wholly shared with any other person and (b) a range of affiliations (e.g., ethnicity) and social roles.</obo:IAO_0000115>
+        <obo:IAO_0000115>A mental quality that is defined by (a) a set of physical, psychological, and interpersonal characteristics that is not wholly shared with any other person and (b) a range of affiliations (e.g., ethnicity) and social roles.</obo:IAO_0000115>
+        <obo:IAO_0000589>personal identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1491,7 +1628,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">personal identity quality</rdfs:label>
+        <rdfs:label>personal identity quality</rdfs:label>
         <skos:altLabel xml:lang="en">self-concept</skos:altLabel>
         <skos:prefLabel>personal identity</skos:prefLabel>
     </owl:Class>
@@ -1502,7 +1639,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000038">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000036"/>
-        <obo:IAO_0000115 xml:lang="en">A personal identity quality consisting of the internalized, evolving, story of oneself that individuals construct to make sense and meaning out of life.</obo:IAO_0000115>
+        <obo:IAO_0000115>A personal identity quality consisting of the internalized, evolving, story of oneself that individuals construct to make sense and meaning out of life.</obo:IAO_0000115>
+        <obo:IAO_0000589>narrative identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1510,7 +1648,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">narrative identity quality</rdfs:label>
+        <rdfs:label>narrative identity quality</rdfs:label>
     </owl:Class>
     
 
@@ -1519,7 +1657,8 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000039">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000036"/>
-        <obo:IAO_0000115 xml:lang="en">A personal identity quality consisting of the recognition of oneself as a persisting entity, resulting from the integration of one&apos;s ego-ideal, life roles, and adjustments to reality.</obo:IAO_0000115>
+        <obo:IAO_0000115>A personal identity quality consisting of the recognition of oneself as a persisting entity, resulting from the integration of one&apos;s ego-ideal, life roles, and adjustments to reality.</obo:IAO_0000115>
+        <obo:IAO_0000589>ego identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1528,7 +1667,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:description>Ego identity may also be understood as an adaptive accomplishment or achievement of the individual vis-a-vis his social environment. Specifically, it is the adaptation of the individual&apos;s special skills, capacities, and strengths to the prevailing role structure of the society in which he lives.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">ego identity quality</rdfs:label>
+        <rdfs:label>ego identity quality</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000039"/>
@@ -1544,6 +1683,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000046">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000033"/>
         <obo:IAO_0000115>A directive information content entity that prescribes any of various established rules, methods, procedures, and practices which have been accepted as guides for social conduct over a relatively long period.</obo:IAO_0000115>
+        <obo:IAO_0000589>social convention directive information entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1552,7 +1692,7 @@ Syed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence thera
         <terms:description>A process during which someone behaves according to established rules, methods, procedures, and practices that have been accepted as guides for social conduct over a relatively long period.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social convention directive information entity</rdfs:label>
+        <rdfs:label>social convention directive information entity</rdfs:label>
         <skos:definition>Everyone conforms to R
 Everyone believes others conform to R
 This belief gives everyone a good reason to conform to R himself 
@@ -1570,24 +1710,43 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     
 
 
+    <!-- http://purl.obolibrary.org/obo/PHASES_0000050 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000050">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115 xml:lang="en">A cognitive process of shifting goals, values, and attachments towards connections with past and future generations and of seeking coherence in one’s life narrative.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">transcendence (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
+        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
+        <terms:created>2025-06-14T22:20:08Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
+        <rdfs:label xml:lang="en">transcendence</rdfs:label>
+        <skos:prefLabel>transcendence</skos:prefLabel>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/PHASES_0002001 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002001">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
-        <obo:IAO_0000115>A mental disposition borne by older adults such that, if realized, is realized in shifting in goals, values, and perspectives towards connections to past and future generations and in seeking coherence in one&apos;s life narrative.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115 xml:lang="en">A cognitive process in which an older adult shifts their goals, values, and perspectives towards connections with past and future generations and seeks coherence in their life narrative.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">gerotranscendence (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-05T17:54:30Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">gerotranscendence disposition</rdfs:label>
+        <rdfs:label xml:lang="en">gerotranscendence</rdfs:label>
         <skos:prefLabel>gerotranscendence</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002001"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>A mental disposition borne by older adults such that, if realized, is realized in shifting in goals, values, and perspectives towards connections to past and future generations and in seeking coherence in one&apos;s life narrative.</owl:annotatedTarget>
+        <owl:annotatedTarget xml:lang="en">A cognitive process in which an older adult shifts their goals, values, and perspectives towards connections with past and future generations and seeks coherence in their life narrative.</owl:annotatedTarget>
         <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/</obo:IAO_0000119>
     </owl:Axiom>
     
@@ -1598,13 +1757,14 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002004">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115>An information content entity that is a principle or body of interrelated principles that purports to explain or predict a number of interrelated phenomena.</obo:IAO_0000115>
+        <obo:IAO_0000589>theory information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:20:31+00:00</terms:created>
-        <rdfs:label xml:lang="en">theory information content entity</rdfs:label>
-        <skos:prefLabel xml:lang="en">theory</skos:prefLabel>
+        <rdfs:label>theory information content entity</rdfs:label>
+        <skos:prefLabel>theory</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002004"/>
@@ -1620,6 +1780,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002005">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002004"/>
         <obo:IAO_0000115>A theory that summarizes and explains mental and behavioral patterns within the context of society and culture.</obo:IAO_0000115>
+        <obo:IAO_0000589>psychological theory (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1627,7 +1788,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:20:56+00:00</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">psychological theory</rdfs:label>
+        <rdfs:label>psychological theory</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002005"/>
@@ -1662,32 +1823,16 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     
 
 
-    <!-- http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
-        <obo:IAO_0000115 xml:lang="en">A  mental disposition borne by agents such that, if realized, is realized in shifting in goals, values, and attachments towards connections to past and future generations and in seeking coherence in one’s life narrative.</obo:IAO_0000115>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
-        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
-        <terms:created>2025-06-14T22:20:08Z</terms:created>
-        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">transcendence disposition</rdfs:label>
-        <skos:prefLabel>transcendence</skos:prefLabel>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/phases.owl/PHASES_0000055 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/phases.owl/PHASES_0000055">
         <rdfs:subClassOf rdf:resource="http://humanbehaviourchange.org/ontology/BCIO_006064"/>
-        <obo:IAO_0000115 xml:lang="en">A psychological need to feel connected to and accepted by a group.</obo:IAO_0000115>
+        <obo:IAO_0000115>A psychological need to feel connected to and accepted by a group.</obo:IAO_0000115>
+        <obo:IAO_0000589>need for a sense of belonging to a community (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">need for a sense of belonging to a community</rdfs:label>
+        <rdfs:label>need for a sense of belonging to a community</rdfs:label>
     </owl:Class>
     
 
@@ -2240,7 +2385,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:description>The convoy model of social relations describes how social relationships contribute to an individual’s health and well-being from a life course and lifespan perspective.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social convoy model</rdfs:label>
+        <rdfs:label>social convoy model</rdfs:label>
     </rdf:Description>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002006"/>
@@ -2263,7 +2408,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:24:11Z</terms:created>
         <terms:description>It states that personality develops across the lifespan through eight sequential psychosocial crises, where the successful resolution of each crisis fosters virtues (e.g., hope, fidelity, or, in later life, wisdom) and lays the foundation of success during the next crisis.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">ego integrity theory (Erikson)</rdfs:label>
+        <rdfs:label>ego integrity theory (Erikson)</rdfs:label>
     </rdf:Description>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002007"/>
@@ -2285,7 +2430,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:26:30Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">self-transcendence theory</rdfs:label>
+        <rdfs:label>self-transcendence theory</rdfs:label>
     </rdf:Description>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002008"/>
