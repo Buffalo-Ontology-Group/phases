@@ -16,6 +16,7 @@ Declaration(NamedIndividual(<https://orcid.org/0000-0002-2999-0103>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0003-2294-3571>))
 Declaration(NamedIndividual(<https://orcid.org/0009-0002-7282-0836>))
 Declaration(NamedIndividual(<https://orcid.org/0009-0009-9778-4641>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-1909-9269>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/contributor>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/created>))
 
@@ -55,6 +56,10 @@ AnnotationAssertion(rdfs:label <https://orcid.org/0009-0002-7282-0836> "Finn Wil
 # Individual: <https://orcid.org/0009-0009-9778-4641> (Sam Smith)
 
 AnnotationAssertion(rdfs:label <https://orcid.org/0009-0009-9778-4641> "Sam Smith"@en)
+
+# Individual: <https://orcid.org/0000-0003-1909-9269> (S. Clint Dowland)
+
+AnnotationAssertion(rdfs:label <https://orcid.org/0000-0003-1909-9269> "S. Clint Dowland"@en)
 
 
 )
