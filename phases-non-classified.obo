@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: phases/releases/2026-02-25/phases-non-classified.owl
+data-version: phases/releases/2026-12-17/phases-non-classified.owl
 subsetdef: PHASES:0002010 ""
 subsetdef: PHASES:0002012 ""
 synonymtypedef: OMO:0003000 "abbreviation"
@@ -24,7 +24,7 @@ idspace: sdg http://purl.unep.org/sdg/
 idspace: skos http://www.w3.org/2004/02/skos/core# 
 idspace: terms http://purl.org/dc/terms/ 
 ontology: phases/phases-non-classified
-property_value: owl:versionInfo "2026-02-25" xsd:string
+property_value: owl:versionInfo "2026-12-17" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9189-9661
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -35,14 +35,14 @@ property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
 property_value: terms:contributor https://orcid.org/0009-0009-9778-4641
 property_value: terms:description "PHASES provides an ontology for integrating research in solitude and gerotranscendence. By integrating these areas of study, we aim to deepen our understanding of each and how they promote healthy aging." xsd:string
 property_value: terms:license https://creativecommons.org/publicdomain/zero/1.0/
-property_value: terms:title "Promoting Health Aging through Semantic Enrichment of Solitude Research (PHASES) Ontology" xsd:string
+property_value: terms:title "Promoting Healthy Aging through Semantic Enrichment of Solitude Research (PHASES) Ontology" xsd:string
 
 [Term]
 id: BCIO:003000
 name: behaviour change intervention
 def: "An intervention that has the aim of influencing human behaviour." []
 is_a: BCIO:037000 ! intervention
-relationship: BFO:0000055 BCIO:028000 ! realises behaviour change intervention scenario plan
+relationship: BFO:0000055 BCIO:028000 ! realizes behaviour change intervention scenario plan
 property_value: IAO:0000112 "Involves use of products, services, activities, rules or environmental objects." xsd:string
 property_value: IAO:0000114 "Published" xsd:string
 property_value: IAO:0000118 "BCI" xsd:string
@@ -51,7 +51,7 @@ property_value: isDefinedBy http://humanbehaviourchange.org/ontology/bcio.owl
 [Term]
 id: BCIO:006014
 name: social alienation
-def: "A <mental disposition> to perceive or experience oneself as isolated from and not meaningfully involved in social groups." []
+def: "A mental disposition to perceive or experience oneself as isolated from and not meaningfully involved in social groups." []
 is_a: MF:0000033 ! mental disposition
 property_value: IAO:0000114 "Published" xsd:string
 property_value: isDefinedBy http://humanbehaviourchange.org/ontology/bcio.owl
@@ -504,6 +504,381 @@ property_value: IAO:0000602 "(iff (ProcessProfile a) (exists (b) (and (Process b
 property_value: isDefinedBy http://purl.obolibrary.org/obo/bfo.owl
 
 [Term]
+id: COB:0000502
+name: characteristic
+property_value: isDefinedBy http://purl.obolibrary.org/obo/cob.owl
+
+[Term]
+id: EMRO:0000000
+name: emotion response process
+def: "A behavioral response that includes overt action, cognitive response, verbal response, or physiological reaction in response to a situation or event, or internal process which evokes positive feelings, negative feelings, or surprise (i.e., emotional experiences)." []
+synonym: "emotion" EXACT []
+is_a: GO:0007610 ! behavior
+property_value: IAO:0000589 "emotion response process (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://opendata.inrae.fr/PO2/Ontology/TransformON/c_5qTfIv" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/GECKO_0000121" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C54266" xsd:string
+property_value: skos:closeMatch "http://semanticscience.org/resource/SIO_000276" xsd:string
+property_value: skos:closeMatch "http://snomed.info/id/285854004" xsd:string
+property_value: skos:prefLabel "emotion response" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0000-0001-9990-8331
+property_value: terms:contributor https://orcid.org/0000-0002-0766-8455
+property_value: terms:created "2025-11-24T20:50:19Z" xsd:dateTime
+
+[Term]
+id: EMRO:0000001
+name: phenomenal cognitive experience
+def: "A cognitive process during which an organism is aware of something either internal or external to itself." [] {IAO:0000119="https://dictionary.apa.org/consciousness", type="owl:Axiom"}
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "phenomenal cognitive experience (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0000-0001-9990-8331
+property_value: terms:contributor https://orcid.org/0000-0002-0766-8455
+property_value: terms:created "2025-11-24T20:52:17Z" xsd:dateTime
+
+[Term]
+id: EMRO:0000002
+name: emotional experience
+def: "A phenomenal cognitive experience evaluated as pleasant or unpleasant." [] {IAO:0000119="https://dictionary.apa.org/feeling", type="owl:Axiom"}
+is_a: EMRO:0000001 ! phenomenal cognitive experience
+property_value: IAO:0000589 "emotional experience (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0000-0001-9990-8331
+property_value: terms:contributor https://orcid.org/0000-0002-0766-8455
+property_value: terms:created "2025-11-24T20:52:39Z" xsd:dateTime
+
+[Term]
+id: EMRO:0000003
+name: anxiety process
+def: "An emotion response process that is a response that occurs more distally in time or physical space with regard to threatening stimuli. Anxiety typically involves worrying about experiencing threats that could or will be experienced in the future." []
+synonym: "anxiousness" RELATED []
+synonym: "social anxiety" RELATED []
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "anxiety process (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D001007" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/HP_0000739" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/MFOEM_000028" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/MONDO_0011918" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C26696" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0002401" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/SYMP_0000412" xsd:string
+property_value: skos:closeMatch "http://semanticscience.org/resource/SIO_000815" xsd:string
+property_value: skos:closeMatch "http://snomed.info/id/48694002" xsd:string
+property_value: skos:prefLabel "anxiety" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0000-0001-9990-8331
+property_value: terms:contributor https://orcid.org/0000-0002-0766-8455
+property_value: terms:created "2025-11-24T20:56:47Z" xsd:dateTime
+
+[Term]
+id: EMRO:0003000
+name: avoidance response behavior
+def: "A behavioral defense response in which an organism seeks to avoid an encounter with a potential external threat." []
+is_a: GO:0002209 ! behavioral defense response
+property_value: IAO:0000589 "avoidance response behavior (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: terms:contributor https://orcid.org/0000-0001-9990-8331
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:contributor https://orcid.org/0009-0003-7246-1252
+property_value: terms:created "2026-05-04T20:41:52Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004000
+name: personality trait characteristic
+def: "A process quality that characterizes relatively stable, consistent, and enduring patterns of behavior, emotion, and cognition in response to stimuli." [] {IAO:0000119="https://dictionary.apa.org/personality-trait", type="owl:Axiom"}
+synonym: "personality dimension" EXACT []
+is_a: PATO:0001236 ! process quality
+property_value: IAO:0000589 "personality trait characteristic (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/MF_0000203" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C17713" xsd:string
+property_value: skos:closeMatch "http://www.ebi.ac.uk/efo/EFO_0004365" xsd:string
+property_value: skos:prefLabel "personality trait" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-05T19:34:58Z" xsd:dateTime
+property_value: terms:description "Personality traits are inferred from a pattern of behaviors, attitudes, feelings, and habits in the individual." xsd:string
+
+[Term]
+id: EMRO:0004003
+name: shyness trait characteristic
+def: "A personality trait characteristic involving a tendency toward discomfort, anxiety, and inhibition in social situations, especially with unfamiliar others." [] {type="owl:Axiom", IAO:0000119="https://dictionary.apa.org/shyness"}
+synonym: "timidity" RELATED []
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000119 "https://dictionary.apa.org/shyness" xsd:string
+property_value: IAO:0000589 "shyness trait characteristic (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D012792" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0013683" xsd:string
+property_value: skos:closeMatch "http://semanticscience.org/resource/SIO_000867" xsd:string
+property_value: skos:prefLabel "shyness" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T16:26:11Z" xsd:dateTime
+property_value: terms:description "It typically involves three components: (a) global feelings of emotional arousal and specific physiological experiences (e.g., pounding heart, sweating, blushing); (b) acute public self-consciousness, self-deprecation, and worries about being evaluated negatively by others; and (c) observable behavior such as quietness, gaze aversion, and social withdrawal." xsd:string
+
+[Term]
+id: EMRO:0004007
+name: introversion trait characteristic
+def: "A personality trait characteristic involving an orientation toward the internal private world of one’s self and one’s inner thoughts and feelings, rather than toward the outer world of people and things." [] {IAO:0000119="https://dictionary.apa.org/introversion", type="owl:Axiom"}
+synonym: "psychology introversion" RELATED []
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000589 "introversion trait characteristic (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D007439" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/GSSO_007104" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/MF_0000026" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0008556" xsd:string
+property_value: skos:prefLabel "introversion" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T16:35:23Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004009
+name: depression process
+def: "An emotion response process involving a negative affective state ranging from unhappiness and discontent to an extreme feeling of sadness, pessimism, and despondency, which may interfere with daily life." [] {IAO:0000119="https://dictionary.apa.org/depression", type="owl:Axiom"}
+synonym: "depressive episode" EXACT []
+synonym: "depressivity" EXACT []
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "depression process (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D003863" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/HP_0000716" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C2982" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0005139" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/SCDO_0000360" xsd:string
+property_value: skos:closeMatch "http://semanticscience.org/resource/SIO_000824" xsd:string
+property_value: skos:prefLabel "depression" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T16:40:11Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004010
+name: societal culture characteristic
+def: "A process quality characterizing the attitudes, values, and behaviors of a population or shared by a particular group within a society, such as a profession, social class, or age group." [] {IAO:0000119="https://dictionary.apa.org/culture", type="owl:Axiom"}
+synonym: "cultural background" RELATED []
+synonym: "cultural belief" RELATED []
+synonym: "cultural value" RELATED []
+synonym: "social culture" EXACT []
+is_a: PATO:0001236 ! process quality
+property_value: IAO:0000589 "societal culture characteristic (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://addictovocab.org/ADDICTO_0001365" xsd:string
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D003469" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C16478" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/SCDO_0000299" xsd:string
+property_value: skos:prefLabel "culture" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T17:03:30Z" xsd:dateTime
+property_value: terms:description "The values, beliefs, language, rituals, traditions, and other behaviors that are passed from one generation to another within any social group. Broad definitions include any socially definable group with its own set of values, behaviors, and beliefs. Accordingly, cultural groups could include groups based on shared identities such as ethnicity." xsd:string
+
+[Term]
+id: EMRO:0004011
+name: creativity
+def: "A cognitive process during which an individual produces or develops original work, theories, techniques, or thoughts." [] {IAO:0000119="https://dictionary.apa.org/creativity", type="owl:Axiom"}
+synonym: "creative ability" RELATED []
+synonym: "creative thinking" RELATED []
+synonym: "creativeness" RELATED []
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "creativity (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D003405" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0004700" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/T4FS_0000165" xsd:string
+property_value: skos:prefLabel "creativity" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T17:06:26Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004012
+name: stress process
+def: "An emotion response process that is a physiological or psychological response to internal or external stressors." [] {IAO:0000119="https://dictionary.apa.org/stress", type="owl:Axiom"}
+synonym: "psychological stress" EXACT []
+synonym: "state of stress" EXACT []
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "stress process (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/GSSO_006346" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C35041" xsd:string
+property_value: skos:closeMatch "http://snomed.info/id/73595000" xsd:string
+property_value: skos:prefLabel "stress" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T17:50:36Z" xsd:dateTime
+property_value: terms:description "Stress involves changes affecting nearly every system of the body, influencing how people feel and behave." xsd:string
+
+[Term]
+id: EMRO:0004013
+name: physically socially isolated
+def: "A quality that charaterizes a person as being socially disengaged because there are not in physical proximity with other people." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC10233527/", type="owl:Axiom"}
+is_a: PATO:0000001 ! quality
+property_value: IAO:0000589 "physically socially isolated (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D012934" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/GSSO_003702" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C21100" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/SCDO_0001084" xsd:string
+property_value: skos:closeMatch "http://snomed.info/id/422650009" xsd:string
+property_value: skos:prefLabel "social isolation" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T18:06:37Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004014
+name: happiness process
+def: "An emotion response process involving a positive affective state of joy, gladness, satisfaction, and well being." [] {IAO:0000119="https://dictionary.apa.org/happiness", type="owl:Axiom"}
+synonym: "gladness" RELATED []
+synonym: "happy" EXACT []
+synonym: "joy" RELATED []
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "happiness process" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D006240" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/MFOEM_000042" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C72670" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0007413" xsd:string
+property_value: skos:closeMatch "http://semanticscience.org/resource/SIO_000840" xsd:string
+property_value: skos:prefLabel "happiness" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T20:14:47Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004015
+name: behavioral inhibition trait characteristic
+def: "A personality trait characteristic involving restraint in engaging with the world combined with a tendency to scrutinize the environment for potential threats and to avoid or withdraw from unfamiliar situations or people." [] {IAO:0000119="https://dictionary.apa.org/behavioral-inhibition", type="owl:Axiom"}
+synonym: "behavioural inhibition" EXACT []
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000589 "behavioral inhibition trait characteristic (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:prefLabel "behavioral inhibition" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T20:20:37Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004016
+name: social withdrawal process
+def: "A behavior response involving the removal of oneself from social interactions." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC3800115/", type="owl:Axiom", IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC8382207/#R10"}
+is_a: GO:0007610 ! behavior
+property_value: IAO:0000589 "social withdrawal process (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/MP_0001361" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NBO_0000565" xsd:string
+property_value: skos:closeMatch "http://snomed.info/id/105411000" xsd:string
+property_value: skos:prefLabel "social withdrawal" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T20:47:51Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004017
+name: loneliness process
+def: "An emotion response process involving affective and cognitive discomfort or uneasiness that arises from perceiving oneself to be alone or otherwise lacking desired social connection." [] {terms:source="https://dictionary.apa.org/loneliness", type="owl:Axiom"}
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "loneliness process (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D008132" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C34785" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0009215" xsd:string
+property_value: skos:closeMatch "http://semanticscience.org/resource/SIO_000852" xsd:string
+property_value: skos:prefLabel "loneliness" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
+property_value: terms:created "2026-06-08T21:04:33Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004020
+name: emotional downregulation process
+def: "An emotion regulation process in which cognitive or behavioral strategies decrease the intensity, frequency, or duration of an emotion state." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC10850342/", type="owl:Axiom"}
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "emotional downregulation process (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:prefLabel "emotional downregulation" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T14:37:28Z" xsd:dateTime
+
+[Term]
+id: EMRO:0004021
+name: motivation
+def: "A cognitive process that involves a person's willingness to exert physical or mental effort in pursuit of a goal or outcome." [] {IAO:0000119="https://dictionary.apa.org/motivation", type="owl:Axiom"}
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "motivation (EMRO)" xsd:string
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro.owl
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D009042" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/CIDO_0000434" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/NCIT_C28495" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/OMIT_0010086" xsd:string
+property_value: skos:closeMatch "http://snomed.info/id/363882003" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T14:49:53Z" xsd:dateTime
+
+[Term]
+id: GO:0002209
+name: behavioral defense response
+namespace: biological_process
+def: "A behavioral response seeking to protect an organism from an perceived external threat to that organism." [GO_REF:0000022, GOC:add] {type="owl:Axiom"}
+synonym: "behavioural defense response" EXACT []
+is_a: GO:0007610 ! behavior
+property_value: isDefinedBy http://purl.obolibrary.org/obo/emro/imports/go_behavior_import.owl
+
+[Term]
+id: GO:0003008
+name: system process
+namespace: biological_process
+def: "A multicellular organismal process carried out by any of the organs or tissues in an organ system. An organ system is a regularly interacting or interdependent group of organs or tissues that work together to carry out a biological objective." [GOC:mtg_cardio] {type="owl:Axiom"}
+synonym: "organ system process" EXACT []
+is_a: GO:0032501 ! multicellular organismal process
+property_value: isDefinedBy http://purl.obolibrary.org/obo/go.owl
+
+[Term]
+id: GO:0007610
+name: behavior
+namespace: biological_process
+alt_id: GO:0023032
+alt_id: GO:0044708
+alt_id: GO:0044709
+def: "The internally coordinated responses (actions or inactions) of animals (individuals or groups) to internal or external stimuli, via a mechanism that involves nervous system activity." [GOC:ems, GOC:jl, ISBN:0395448956, PMID:20160973] {type="owl:Axiom"}
+comment: 1. Note that this term is in the subset of terms that should not be used for direct gene product annotation. Instead, select a child term or, if no appropriate child term exists, please request a new term. Direct annotations to this term may be amended during annotation reviews.\n2. While a broader definition of behavior encompassing plants and single cell organisms would be justified on the basis of some usage (see PMID:20160973 for discussion), GO uses a tight definition that limits behavior to animals and to responses involving the nervous system, excluding plant responses that GO classifies under development, and responses of unicellular organisms that has general classifications for covering the responses of cells in multicellular organisms (e.g. cell chemotaxis).
+subset: gocheck_do_not_annotate
+subset: goslim_agr
+subset: goslim_flybase_ribbon
+synonym: "behavioral response to stimulus" EXACT []
+synonym: "behaviour" EXACT []
+synonym: "behavioural response to stimulus" EXACT []
+synonym: "single-organism behavior" RELATED []
+xref: Wikipedia:Behavior
+is_a: GO:0032501 ! multicellular organismal process
+property_value: isDefinedBy http://purl.obolibrary.org/obo/go.owl
+property_value: skos:prefLabel "behavioral response to stimulus" xsd:string
+created_by: jl
+creation_date: 2012-09-20T14:06:08Z
+
+[Term]
 id: GO:0008150
 name: biological_process
 namespace: biological_process
@@ -527,8 +902,55 @@ xref: Wikipedia:Biological_process
 is_a: BFO:0000015 ! process
 property_value: IAO:0000233 "https://github.com/geneontology/go-ontology/issues/24968" xsd:anyURI
 property_value: isDefinedBy http://humanbehaviourchange.org/ontology/bcio.owl
+property_value: isDefinedBy http://purl.obolibrary.org/obo/go.owl
 created_by: jl
 creation_date: 2012-09-19T15:05:24Z
+
+[Term]
+id: GO:0032501
+name: multicellular organismal process
+namespace: biological_process
+alt_id: GO:0044707
+alt_id: GO:0050874
+def: "Any biological process, occurring at the level of a multicellular organism, pertinent to its function." [GOC:curators, GOC:dph, GOC:isa_complete, GOC:tb] {type="owl:Axiom"}
+comment: Note that this term is in the subset of terms that should not be used for direct gene product annotation. Instead, select a child term or, if no appropriate child term exists, please request a new term. Direct annotations to this term may be amended during annotation QC.
+subset: gocheck_do_not_annotate
+subset: goslim_pir
+synonym: "organismal physiological process" EXACT []
+synonym: "single-multicellular organism process" RELATED []
+is_a: GO:0008150 ! biological_process
+property_value: IAO:0000233 "https://github.com/geneontology/go-ontology/issues/27189" xsd:anyURI
+property_value: isDefinedBy http://purl.obolibrary.org/obo/go.owl
+created_by: jl
+creation_date: 2012-09-19T16:07:47Z
+
+[Term]
+id: GO:0050877
+name: nervous system process
+namespace: biological_process
+def: "An organ system process carried out by any of the organs or tissues of the neurological system." [GOC:ai, GOC:mtg_cardio] {type="owl:Axiom"}
+subset: goslim_agr
+subset: goslim_chembl
+subset: goslim_flybase_ribbon
+subset: goslim_generic
+subset: goslim_pir
+synonym: "neurological system process" EXACT []
+synonym: "neurophysiological process" EXACT []
+synonym: "pan-neural process" RELATED []
+is_a: GO:0003008 ! system process
+property_value: IAO:0000233 "https://github.com/geneontology/go-ontology/issues/13824" xsd:anyURI
+property_value: isDefinedBy http://purl.obolibrary.org/obo/go.owl
+
+[Term]
+id: GO:0050890
+name: cognition
+namespace: biological_process
+def: "The operation of the mind by which an organism becomes aware of objects of thought or perception; it includes the mental activities associated with thinking, learning, and memory." [ISBN:0721619908] {type="owl:Axiom"}
+subset: goslim_drosophila
+xref: Wikipedia:Cognition
+is_a: GO:0050877 ! nervous system process
+property_value: isDefinedBy http://purl.obolibrary.org/obo/go.owl
+property_value: skos:prefLabel "cognitive process" xsd:string
 
 [Term]
 id: IAO:0000027
@@ -783,11 +1205,36 @@ property_value: IAO:0000232 "creation date: 2010-01-25T04:51:11Z" xsd:string
 property_value: isDefinedBy http://humanbehaviourchange.org/ontology/bcio.owl
 
 [Term]
+id: PATO:0000001
+name: quality
+namespace: quality
+alt_id: PATO:0000072
+def: "A dependent entity that inheres in a bearer by virtue of how the bearer is related to other entities" [PATOC:GVG] {type="owl:Axiom"}
+is_a: COB:0000502 ! characteristic
+property_value: isDefinedBy http://purl.obolibrary.org/obo/pato.owl
+
+[Term]
+id: PATO:0001236
+name: process quality
+namespace: quality
+alt_id: PATO:0001239
+alt_id: PATO:0001240
+def: "A quality which inheres in an process." [PATOC:GVG] {type="owl:Axiom"}
+comment: See comments of relational quality of a physical entity.
+synonym: "quality of a process" EXACT []
+synonym: "quality of occurrent" EXACT []
+synonym: "quality of process" EXACT []
+synonym: "relational quality of occurrent" EXACT []
+is_a: PATO:0000001 ! quality
+property_value: isDefinedBy http://purl.obolibrary.org/obo/pato.owl
+
+[Term]
 id: PHASES:0000000
 name: reminiscence therapy process
 def: "A behavior change intervention that uses life histories—written, oral, or both—to improve psychological well-being. The therapy is often used with older people." [] {IAO:0000119="https://dictionary.apa.org/reminiscence-therapy", type="owl:Axiom"}
 subset: PHASES:0002010
 is_a: BCIO:003000 ! behaviour change intervention
+property_value: skos:closeMatch "http://snomed.info/id/228549005" xsd:string
 property_value: skos:prefLabel "reminiscence therapy" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -799,10 +1246,11 @@ property_value: terms:description "Reminiscence therapy is a psychosocial interv
 [Term]
 id: PHASES:0000005
 name: cognitive appraisal representational pattern quality
+def: "A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000031 ! cognitive representational pattern quality
-property_value: skos:definition "A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity." xsd:string
+property_value: IAO:0000589 "cognitive appraisal representational pattern quality (PHASES)" xsd:string
 property_value: skos:prefLabel "appraisal quality" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -813,10 +1261,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 [Term]
 id: PHASES:0000006
 name: self-appraisal representational pattern quality
+def: "A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000005 ! cognitive appraisal representational pattern quality
-property_value: skos:definition "A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves." xsd:string
+property_value: IAO:0000589 "self-appraisal representational pattern quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -826,10 +1275,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 [Term]
 id: PHASES:0000007
 name: self-efficacy representational pattern quality
+def: "A self-appraisal representational pattern quality consisting of an evaluation of the agent's capability to achieve objectives or satisfy desires." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000006 ! self-appraisal representational pattern quality
-property_value: skos:definition "A self-appraisal representational pattern quality consisting of an evaluation of the agent's capability to achieve objectives or satisfy desires." xsd:string
+property_value: IAO:0000589 "self-efficacy representational pattern quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -839,9 +1289,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 [Term]
 id: PHASES:0000008
 name: psychological construct information content entity
+def: "An information content entity representing an abstract, unobservable, hypothetical entity inferred from postulated thoughts and observable behaviors, representing patterns of psychologically related phenomena." [] {IAO:0000119="https://www.sciencedirect.com/science/article/pii/S0160289624000266", type="owl:Axiom"}
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: IAO:0000030 ! information content entity
+property_value: IAO:0000589 "psychological construct information content entity (PHASES)" xsd:string
 property_value: skos:prefLabel "psychological construct" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -852,10 +1304,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 [Term]
 id: PHASES:0000009
 name: psychoanalytic psychological identity construct information content entity
+def: "A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000008 ! psychological construct information content entity
-property_value: skos:definition "A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego." xsd:string
+property_value: IAO:0000589 "psychoanalytic psychological identity construct information content entity (PHASES)" xsd:string
 property_value: skos:prefLabel "psychoanalytic psychological identity construct" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -866,23 +1319,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 [Term]
 id: PHASES:0000010
 name: performative identity quality
+def: "A personal identity quality formed as a result of the agent's performative behaviors as influencing and influenced by the formation of one's psychological identity." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000036 ! personal identity quality
-property_value: skos:definition "A personal identity quality formed as a result of the agent's performative behaviors as influencing and influenced by the formation of one's psychological identity." xsd:string
-property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
-property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
-property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
-property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
-property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
-
-[Term]
-id: PHASES:0000011
-name: social withdrawal disposition
-subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
-property_value: skos:definition "A mental disposition that, if realized, is realized in the consistent avoidance of social interactions with both familiar and unfamiliar peers due to psychological traits such as social fear or anxiety." xsd:string
-property_value: skos:prefLabel "social withdrawal" xsd:string
+property_value: IAO:0000589 "performative identity quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -891,10 +1332,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 
 [Term]
 id: PHASES:0000012
-name: self-transcendence disposition
+name: self-transcendence
+def: "A transcendence process that involves shifting one’s focus beyond the self toward broader existential, moral, or spiritual concerns, including care for others, connection with nature, or alignment with perceived universal values." []
 subset: PHASES:0002010
-is_a: PHASES:0000050 ! transcendence disposition
-property_value: skos:definition "A transcendence disposition that, if realized, is realized in shifting one’s focus beyond the self toward broader existential, moral, or spiritual concerns, including care for others, connection with nature, or alignment with perceived universal values." xsd:string
+is_a: PHASES:0000050 ! transcendence
+property_value: IAO:0000589 "self-transcendence (PHASES)" xsd:string
 property_value: skos:prefLabel "self-transcendence" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -905,10 +1347,11 @@ property_value: terms:description "Self-transcendence is a concept relevant to u
 
 [Term]
 id: PHASES:0000021
-name: elective solitude disposition
+name: elective solitude
+def: "A cognitive process of intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals." []
 subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
-property_value: skos:definition "A mental disposition that, if realized, is realized in intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals." xsd:string
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "elective solitude (PHASES)" xsd:string
 property_value: skos:prefLabel "elective solitude" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -918,10 +1361,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 
 [Term]
 id: PHASES:0000022
-name: imposed solitude characteristic
+name: imposed solitude trait characteristic
+def: "A personality trait characteristic associated with being physically or socially alone due to external constraints or circumstances, and not by personal choice." []
 subset: PHASES:0002012
-is_a: BFO:0000020 ! specifically dependent continuant
-property_value: skos:definition "A characteristic of a person that is physically or socially alone due to external constraints or circumstances, and not by personal choice." xsd:string
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000589 "imposed solitude trait characteristic (PHASES)" xsd:string
 property_value: skos:prefLabel "imposed solitude" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -931,10 +1375,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 
 [Term]
 id: PHASES:0000023
-name: ambient sociability disposition
+name: ambient sociability
+def: "A cognitive process of retaining a sense of social presence without direct social engagement with others in a public or semi-public space." []
 subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
-property_value: skos:definition "A mental disposition that is realized in retaining the sense of social presence without direct social engagement with others in a public or semi-public space." xsd:string
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "ambient sociability (PHASES)" xsd:string
 property_value: skos:prefLabel "ambient sociability" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -945,10 +1390,11 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 [Term]
 id: PHASES:0000024
 name: healthy aging process
+def: "A biological process in which functional ability, emotional well-being, and social engagement are maintained in later life, relative to cultural and personal expectations." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: GO:0008150 ! biological_process
-property_value: skos:definition "A biological process that is realized in maintaining functional ability, emotional well-being, and social engagement in later life, relative to cultural and personal expectations." xsd:string
+property_value: IAO:0000589 "healthy aging process (PHASES)" xsd:string
 property_value: skos:prefLabel "healthy aging" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -960,10 +1406,11 @@ property_value: terms:description "Healthy aging is the process of preserving an
 [Term]
 id: PHASES:0000025
 name: successful aging construct information content entity
+def: "A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000008 ! psychological construct information content entity
-property_value: skos:definition "A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well." xsd:string
+property_value: IAO:0000589 "successful aging construct information content entity (PHASES)" xsd:string
 property_value: skos:prefLabel "successful aging construct" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -972,40 +1419,13 @@ property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
 property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 
 [Term]
-id: PHASES:0000026
-name: aloneliness disposition
-subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
-property_value: skos:definition "A mental disposition that, if realized, is realized in experiencing discomfort or distress due to a perceived lack of desired time alone." xsd:string
-property_value: skos:prefLabel "aloneliness" xsd:string
-property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
-property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
-property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
-property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
-property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
-property_value: terms:description "Aloneliness is conceptualized as the negative feelings that arise from the perception that one is not spending enough time alone." xsd:string
-
-[Term]
 id: PHASES:0000027
-name: social detachment disposition
+name: social detachment
+def: "A cognitive process of having reduced motivation to engage in or maintain social relationships, often without distress or social fear." []
 subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
-property_value: skos:definition "A mental disposition that, if realized, is realized in reduced motivation to engage in or maintain social relationships, often without distress or social fear." xsd:string
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "social detachment (PHASES)" xsd:string
 property_value: skos:prefLabel "social detachment" xsd:string
-property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
-property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
-property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
-property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
-property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
-property_value: terms:description "When a person socialy withdrawls, he or she retreats from interpersonal relationships, usually accompanied by an attitude of indifference, detachment, and aloofness. Social withdrawal is often associated with disorders such as schizophrenia, autism spectrum disorder, and depression." xsd:string
-
-[Term]
-id: PHASES:0000028
-name: shyness behavior disposition
-subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
-property_value: skos:definition "A mental disposition to social anxiety that, if realized, is realized in the inhibition of behavior during potential social interaction due to fear of negative evaluation." xsd:string
-property_value: skos:prefLabel "shyness" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1014,10 +1434,13 @@ property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 
 [Term]
 id: PHASES:0000029
-name: solitude affinity disposition
+name: solitude affinity
+def: "A cognitive process characterized by seeking out and enjoying time spent alone for reflection, creativity, or restoration." []
 subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
-property_value: skos:definition "A mental disposition that, if realized, is realized in seeking out and enjoying time spent alone for reflection, creativity, or restoration." xsd:string
+synonym: "affinity for aloneness" EXACT []
+synonym: "affinity for solitude" EXACT []
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "solitude affinity (PHASES)" xsd:string
 property_value: skos:prefLabel "solitude affinity" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -1032,6 +1455,7 @@ def: "A quality that concretizes some information content entity." []
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: BFO:0000019 ! quality
+property_value: IAO:0000589 "representational pattern quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1046,6 +1470,7 @@ def: "A mental representational pattern quality that has mind-to-world direction
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000032 ! mental representational pattern quality
+property_value: IAO:0000589 "cognitive representational pattern quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1060,6 +1485,7 @@ def: "A representational pattern quality that specifically depends on the cognit
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000030 ! representational pattern quality
+property_value: IAO:0000589 "mental representational pattern quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1074,6 +1500,7 @@ def: "A mental quality that is defined by (a) a set of physical, psychological, 
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: MF:0000075 ! mental quality
+property_value: IAO:0000589 "personal identity quality (PHASES)" xsd:string
 property_value: skos:altLabel "self-concept" xsd:string
 property_value: skos:prefLabel "personal identity" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
@@ -1089,6 +1516,7 @@ def: "A personal identity quality consisting of the internalized, evolving, stor
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000036 ! personal identity quality
+property_value: IAO:0000589 "narrative identity quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1102,6 +1530,7 @@ def: "A personal identity quality consisting of the recognition of oneself as a 
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0000036 ! personal identity quality
+property_value: IAO:0000589 "ego identity quality (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1111,12 +1540,14 @@ property_value: terms:description "Ego identity may also be understood as an ada
 
 [Term]
 id: PHASES:0000042
-name: anxious solitude construct information content entity
-def: "A psychological construct that is putatively about biologically-based dispositions to avoid others due to social fears and anxieties" []
+name: anxious withdrawal trait characteristic
+def: "A personality trait characteristic associated with a tendency to withdraw from social interactions due to social anxiety." []
 comment: How are behavioral inhibition and anxious-solitude related to and distinct from solitude? (anxious-solitude, and behavioral inhibition are all constructs reflecting biologically-based dispositions to avoid others due to social fears and anxieties)
 subset: PHASES:0002012
-is_a: PHASES:0000008 ! psychological construct information content entity
-property_value: skos:prefLabel "anxious solitude construct" xsd:string
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000118 "anxious solitude" xsd:string
+property_value: IAO:0000589 "anxious withdrawal trait characteristic (PHASES)" xsd:string
+property_value: skos:prefLabel "anxious withdrawal" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1130,6 +1561,7 @@ def: "A directive information content entity that prescribes any of various esta
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: IAO:0000033 ! directive information entity
+property_value: IAO:0000589 "social convention directive information entity (PHASES)" xsd:string
 property_value: skos:definition "Everyone conforms to R\nEveryone believes others conform to R\nThis belief gives everyone a good reason to conform to R himself \nEveryone believes others are doing the best they can to conform to R\nR is not the only possible regularity meeting (3) and (4)\nEach of the preceding factors are in principle common knowledge" xsd:string
 property_value: skos:prefLabel "social convention" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
@@ -1141,24 +1573,12 @@ property_value: terms:description "A process during which someone behaves accord
 
 [Term]
 id: PHASES:0000050
-name: transcendence disposition
-def: "A  mental disposition borne by agents such that, if realized, is realized in shifting in goals, values, and attachments towards connections to past and future generations and in seeking coherence in one’s life narrative." []
+name: transcendence
+def: "A cognitive process of shifting goals, values, and attachments towards connections with past and future generations and of seeking coherence in one’s life narrative." []
 subset: PHASES:0002010
-is_a: MF:0000033 ! mental disposition
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "transcendence (PHASES)" xsd:string
 property_value: skos:prefLabel "transcendence" xsd:string
-property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
-property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
-property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
-property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
-property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
-
-[Term]
-id: PHASES:0000051
-name: social isolation process
-def: "A process in which an individual objectively lacks social connection such that there is little or no opportunity for social interaction." []
-subset: PHASES:0002012
-is_a: BFO:0000015 ! process
-property_value: skos:prefLabel "social isolation state" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1171,17 +1591,19 @@ name: need for a sense of belonging to a community
 def: "A psychological need to feel connected to and accepted by a group." []
 subset: PHASES:0002010
 is_a: BCIO:006064 ! psychological need
+property_value: IAO:0000589 "need for a sense of belonging to a community (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
 property_value: terms:created "2025-06-14T22:20:08Z" xsd:string
 
 [Term]
 id: PHASES:0002000
-name: solitude behavior disposition
-def: "A mental disposition that, if realized, is realized in being physical alone or in lacking social interactions, whether desired or not." [] {type="owl:Axiom", IAO:0000119="Oliveira, J., Guerra, S., Sousa, L., & Ribeiro, O. (2024). Solitude in old age: a scoping review of conceptualisations, associated factors and impacts. Aging & Mental Health, 29(2), 220–227. https://doi.org/10.1080/13607863.2024.2379408"}
-comment: Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie
-comment: What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment.
+name: solitude process
+def: "An emotion process characterized by being physically alone or lacking social interaction, whether desired or not." [] {type="owl:Axiom", IAO:0000119="Oliveira, J., Guerra, S., Sousa, L., & Ribeiro, O. (2024). Solitude in old age: a scoping review of conceptualisations, associated factors and impacts. Aging & Mental Health, 29(2), 220–227. https://doi.org/10.1080/13607863.2024.2379408"}
+comment: -Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie\n\n- What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment.
 subset: PHASES:0002012
-is_a: MF:0000033 ! mental disposition
+synonym: "aloneness" EXACT []
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "solitude process (PHASES)" xsd:string
 property_value: skos:prefLabel "solitude" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -1191,30 +1613,17 @@ property_value: terms:created "2025-02-05T17:49:47+00:00" xsd:dateTime
 
 [Term]
 id: PHASES:0002001
-name: gerotranscendence disposition
-def: "A mental disposition borne by older adults such that, if realized, is realized in shifting in goals, values, and perspectives towards connections to past and future generations and in seeking coherence in one's life narrative." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/", type="owl:Axiom"}
+name: gerotranscendence
+def: "A cognitive process in which an older adult shifts their goals, values, and perspectives towards connections with past and future generations and seeks coherence in their life narrative." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/", type="owl:Axiom"}
 subset: PHASES:0002010
-is_a: MF:0000033 ! mental disposition
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "gerotranscendence (PHASES)" xsd:string
 property_value: skos:prefLabel "gerotranscendence" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
 property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
 property_value: terms:created "2025-02-05T17:54:30Z" xsd:dateTime
-
-[Term]
-id: PHASES:0002002
-name: social isolation behavior disposition
-def: "Social alienation that, if realized, is realized in being physically alone and desiring not to be." [] {type="owl:Axiom", IAO:0000119="https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected"}
-subset: PHASES:0002012
-is_a: BCIO:006014 ! social alienation
-property_value: skos:prefLabel "social isolation" xsd:string
-property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
-property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
-property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
-property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
-property_value: terms:created "2025-02-26T21:16:23+00:00" xsd:dateTime
-property_value: terms:description "Social isolation ranges from the voluntary withdrawal from social interaction, where an individual chooses to disengage for personal or situational reasons to involuntary isolation, where separation from others is imposed externally or occurs against th eindividual's will." xsd:string {terms:source="Biordi, D. L., & Nicholson, N. R. (2013). Social isolation. Chronic illness: Impact and intervention, 97-132.", type="owl:Axiom"}
 
 [Term]
 id: PHASES:0002003
@@ -1233,6 +1642,7 @@ id: PHASES:0002004
 name: theory information content entity
 def: "An information content entity that is a principle or body of interrelated principles that purports to explain or predict a number of interrelated phenomena." [] {IAO:0000119="https://dictionary.apa.org/theory", type="owl:Axiom"}
 is_a: IAO:0000030 ! information content entity
+property_value: IAO:0000589 "theory information content entity (PHASES)" xsd:string
 property_value: skos:prefLabel "theory" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
@@ -1247,6 +1657,7 @@ def: "A theory that summarizes and explains mental and behavioral patterns withi
 subset: PHASES:0002010
 subset: PHASES:0002012
 is_a: PHASES:0002004 ! theory information content entity
+property_value: IAO:0000589 "psychological theory (PHASES)" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
 property_value: terms:contributor https://orcid.org/0000-0002-1118-1738
@@ -1293,6 +1704,255 @@ property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
 property_value: terms:created "2025-02-26T21:26:30Z" xsd:dateTime
 
 [Term]
+id: PHASES:0002050
+name: hikikomori
+def: "A social withdrawal process of staying at home for a long period without taking part in any social activities, such as attending school, working, or socializing with friends." [] {IAO:0000119="Kaneko, S. (2006). Japan’s ‘Socially Withdrawn Youths’ and Time Constraints in Japanese Society: Management and conceptualization of time in a support group for ‘hikikomori’: Management and conceptualization of time in a support group for ‘hikikomori’. Time & Society, 15(2-3), 233-249. https://doi.org/10.1177/0961463X06067034", IAO:0000119="Teo AR, Gaw AC. Hikikomori, a Japanese culture-bound syndrome of social withdrawal?: A proposal for DSM-5. J Nerv Ment Dis. 2010 Jun;198(6):444-9. doi: 10.1097/NMD.0b013e3181e086b1. PMID: 20531124; PMCID: PMC4912003.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4912003/", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: EMRO:0004016 ! social withdrawal process
+property_value: IAO:0000589 "hikikomori (PHASES)" xsd:string
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/C000711527" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T12:20:55Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002051
+name: ostracism process
+def: "A behavioral process in which an individual is rejected, ignored or excluded by a group." [] {IAO:0000119="Lei Y, Li M, Lin C, Zhang C, Yu Z. The effect of ostracism on social withdrawal behavior: the mediating role of self-esteem and the moderating role of rejection sensitivity. Front Psychol. 2024 Aug 6;15:1411697. doi: 10.3389/fpsyg.2024.1411697. PMID: 39171229; PMCID: PMC11337101.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11337101/#ref62", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: GO:0007610 ! behavior
+property_value: IAO:0000589 "ostracism process (PHASES)" xsd:string
+property_value: skos:closeMatch "http://id.nlm.nih.gov/mesh/D000091488" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T12:25:55Z" xsd:dateTime
+property_value: terms:description "Ostracism, being ignored and excluded, causes social pain and threatens fundamental human needs of belonging, self-esteem, control, and meaningful existence." xsd:string {terms:source="Ren, D., Wesselmann, E., & Williams, K. D. (2016). Evidence for Another Response to Ostracism: Solitude Seeking: Solitude Seeking. Social Psychological and Personality Science, 7(3), 204-212. https://doi.org/10.1177/1948550615616169", type="owl:Axiom"}
+
+[Term]
+id: PHASES:0002052
+name: preference for solitude trait characteristic
+def: "A personality trait characteristic associated with a tendency to seek solitude over others’ company, regardless of the reasons for wanting time alone." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000118 "affinity for solitude" xsd:string
+property_value: IAO:0000589 "preference for solitude trait characteristic (PHASES)" xsd:string
+property_value: skos:prefLabel "preference for solitude" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T12:28:54Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002053
+name: aversion for solitude trait characteristic
+def: "A personality trait characteristic that consists of an aversion to spending time alone." [] {type="owl:Axiom", IAO:0000119="https://www.sciencedirect.com/science/article/pii/S0191886909003183"}
+subset: PHASES:0002012
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000118 "aversion to aloneness" xsd:string
+property_value: IAO:0000589 "aversion for solitude trait characteristic (PHASES)" xsd:string
+property_value: skos:prefLabel "aversion for solitude" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T12:33:00Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002054
+name: unsociability trait characteristic
+def: "A personality trait characteristic that consists of a preference for solitude and solitary activities, driven by an intrinsic motivation to spend time alone because of its positive appeal, rather than social fear, social-evaluation concerns, sadness, lethargy, a need for privacy, or avoidance of unpleasant social circumstances." [] {type="owl:Axiom", IAO:0000119="https://www.sciencedirect.com/science/article/pii/S0732118X17301800"}
+subset: PHASES:0002012
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000589 "unsociability trait characteristic (PHASES)" xsd:string
+property_value: skos:prefLabel "unsociability" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T12:39:58Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002056
+name: belief about solitude
+def: "A cognitive process that shapes how people experience loneliness, demonstrating how their mindset about solitude influences whether it feels isolating or restorative." [] {type="owl:Axiom", IAO:0000119="https://isr.umich.edu/news-events/news-releases/the-loneliness-paradox-being-alone-may-not-be-so-bad/"}
+subset: PHASES:0002012
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "belief about solitude (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T12:45:35Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002057
+name: positive solitude process
+def: "A solitude process in which individuals feel positively connected with themselves and are less influenced by the reality of their relationships or their expectations of others." [] {IAO:0000119="Fan Z, Shi X, Lu X, Zhang J, Li L. Impact of self-stigma of loneliness on psychological distress in older adults: mediation effect of relative deprivation and moderation effect of positive solitude. BMC Geriatr. 2025 May 3;25(1):309. doi: 10.1186/s12877-025-05904-x. PMID: 40319272; PMCID: PMC12049774.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12049774/", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: PHASES:0002000 ! solitude process
+property_value: IAO:0000589 "positive solitude (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T12:47:25Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002058
+name: complete solitude process
+def: "A solitude process of being both physically separated from others and inwardly focused." [] {IAO:0000119="Weinstein N, Hansen H, Nguyen TV. Definitions of Solitude in Everyday Life. Pers Soc Psychol Bull. 2023 Dec;49(12):1663-1678. doi: 10.1177/01461672221115941. Epub 2022 Sep 3. PMID: 36062325; PMCID: PMC10637102.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: PHASES:0002000 ! solitude process
+property_value: IAO:0000589 "complete solitude (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T13:04:00Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002061
+name: solitary activity process
+def: "A behavioral process that include activities such as watching television, reading, and other hobbies that are often carried out alone." [] {IAO:0000119="https://academic.oup.com/psychsocgerontology/article/75/7/1585/5398326?login=true", type="owl:Axiom"}
+subset: PHASES:0002012
+synonym: "solo experience" RELATED []
+is_a: GO:0007610 ! behavior
+property_value: IAO:0000589 "solitary activity process (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T14:11:34Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002064
+name: solitude skill
+def: "A cognitive process of navigating the domain of solitude and benefiting from time alone, which may require specific psychological resources or abilities." [] {IAO:0000119="https://psycnet.apa.org/fulltext/2022-13504-001.html", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "solitude skill (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-12T14:21:52Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002065
+name: solitude and social balance
+def: "A cognitive process of balancing time spent in solitude and time spent socializing with others, influencing individual well-being." [] {IAO:0000119="https://www.nature.com/articles/s41598-023-44507-7", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: GO:0050890 ! cognition
+property_value: IAO:0000589 "solitude and social balance (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-12T14:22:28Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002066
+name: shyness-sensitivity trait characteristic
+def: "A personality trait characteristic associated with wariness and anxious reactivity in response to social novelty or perceived social evaluation." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC8124417/", IAO:0000119="https://academic.oup.com/chidev/article/86/6/1848/8264178", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000589 "shyness-sensitivity trait characteristic (PHASES)" xsd:string
+property_value: skos:prefLabel "shyness-sensitivity" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T14:23:46Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002067
+name: self-determined motivation for solitude trait characteristic
+def: "A personality trait characteristic associated with a tendency to seek solitude for the enjoyment and meaningful personal benefits gained from spending time alone." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/", type="owl:Axiom"}
+subset: PHASES:0002012
+synonym: "autonomous motivation for solitude" EXACT []
+is_a: EMRO:0004000 ! personality trait characteristic
+property_value: IAO:0000589 "self-determined motivation for solitude trait characteristic (PHASES)" xsd:string
+property_value: skos:prefLabel "self-determined motivation for solitude" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-12T17:37:54Z" xsd:dateTime
+property_value: terms:description "Self-determined or autonomous motivation for solitude is defined as being motivated to be alone for its benefits and enjoyment. It is an important predictor of solitary enjoyment." xsd:string {terms:source="https://selfdeterminationtheory.org/wp-content/uploads/2023/12/2022_NguyenWeinsteinDeci_Solitude.pdf", type="owl:Axiom"}
+
+[Term]
+id: PHASES:0002068
+name: me-time
+def: "A solitude process of deliberately choosing to be alone, during which an individual positively experiences being able to do what they want to do." [] {IAO:0000119="Rodriguez, M., & Campbell, S. W. (2025). From “isolation” to “me-time”: linguistic shifts enhance solitary experiences. Cognition and Emotion, 39(8), 1820–1840. https://doi.org/10.1080/02699931.2024.2445080", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: PHASES:0002000 ! solitude process
+property_value: IAO:0000589 "me-time (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-12T19:25:31Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002069
+name: quiet-time
+def: "A solitude process defined as an individual's pursuit of ultimate quiet, served as a required condition of silence to achieve internal focus and, therefore, meaningful solitude." [] {IAO:0000119="Weinstein N, Hansen H, Nguyen TV. Definitions of Solitude in Everyday Life. Pers Soc Psychol Bull. 2023 Dec;49(12):1663-1678. doi: 10.1177/01461672221115941. Epub 2022 Sep 3. PMID: 36062325; PMCID: PMC10637102.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: PHASES:0002000 ! solitude process
+property_value: IAO:0000589 "quiet-time (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:contributor https://orcid.org/0000-0001-9625-1899
+property_value: terms:created "2026-10-14T15:49:42Z" xsd:dateTime
+property_value: terms:description "Sitting quietly in solitude leads to significant drops in both high-arousal positive (e.g., excited) and high arousal negative (e.g., anxious) affect, whereas low-arousal affects–both positive (e.g., calm) and negative (e.g., sad)–increase. Referred to as the deactivation effect, time spent in solitude dampens arousal levels and gives rise to low-arousal states such as relaxation, if positive, and loneliness, if negative." xsd:string {IAO:0000119="Nguyen, T.-V. T. , Weinstein, N. , & Deci, E. (2022). Alone with our thoughts: Investigation of autonomy supportive framing as a driver of enjoyment during quiet time in solitude. Collabra: Psychology, 8(1), 31629. 10.1525/collabra.31629\nhttps://centaur.reading.ac.uk/102790/1/collabra_2022_8_1_31629.pdf", type="owl:Axiom"}
+
+[Term]
+id: PHASES:0002070
+name: aloneliness process
+def: "An emotion response process in which negative feelings arise from the perception that one is not spending enough time alone." [] {type="owl:Axiom", IAO:0000119="https://www.sciencedirect.com/science/article/pii/S0191886919303101#:~:text=The%20negative%20implications%20of%20solitude,to%20meet)%20their%20social%20needs."}
+is_a: EMRO:0000000 ! emotion response process
+property_value: IAO:0000589 "aloneliness process (PHASES)" xsd:string
+property_value: IAO:0000589 PHASES:0002012
+property_value: skos:prefLabel "aloneliness" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-16T16:37:37Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002075
+name: peer isolation process
+def: "A behavioral process of having limited friendship ties, lacking stable, close friendships, and being marginalized by peers." [] {type="owl:Axiom", IAO:0000119="https://journals.sagepub.com/doi/10.1177/0011128713501031"}
+subset: PHASES:0002012
+is_a: GO:0007610 ! behavior
+property_value: IAO:0000589 "peer isolation process (PHASES)" xsd:string
+property_value: skos:prefLabel "peer isolation" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-19T18:39:43Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002076
+name: peer rejection process
+def: "An ostracism process which occurs as a coercive social contingency endangered by aggressive, oppositional behavior." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC4440840/", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: PHASES:0002051 ! ostracism process
+property_value: IAO:0000589 "peer rejection process (PHASES)" xsd:string
+property_value: skos:closeMatch "http://purl.obolibrary.org/obo/GSSO_003957" xsd:string
+property_value: skos:prefLabel "peer rejection" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-19T18:48:55Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002077
+name: peer exclusion process
+def: "An ostracism process in which an individual is left out of peers’ activities." [] {IAO:0000119="https://psycnet.apa.org/fulltext/2006-02666-001.pdf", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: PHASES:0002051 ! ostracism process
+property_value: IAO:0000589 "peer exclusion process (PHASES)" xsd:string
+property_value: skos:prefLabel "peer exclusion" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-19T18:49:48Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002078
+name: friendlessness
+def: "A physically socially isolated quality of an individual wherein lack of friendship is imposed by others rather than chosen by the individual." [] {IAO:0000119="https://pmc.ncbi.nlm.nih.gov/articles/PMC11830404/", type="owl:Axiom"}
+subset: PHASES:0002012
+is_a: EMRO:0004013 ! physically socially isolated
+property_value: IAO:0000589 "friendlessness (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-10-19T18:52:07Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002079
+name: enjoyment of solitude
+def: "An emotional experience of finding pleasure in spending time alone." [] {IAO:0000119="https://onlinelibrary.wiley.com/doi/10.1111/jopy.12914", type="owl:Axiom"}
+is_a: EMRO:0000002 ! emotional experience
+property_value: IAO:0000589 "enjoyment of solitude (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-11-18T15:22:32Z" xsd:dateTime
+
+[Term]
+id: PHASES:0002080
+name: peer victimization process
+def: "A behavioral process in which one or more peers repeatedly and systematically abuse their power over a period of time, with the deliberate intention of causing injury or discomfort to another individual." [] {IAO:0000119="https://www.sciencedirect.com/science/article/pii/S1359178917302732", type="owl:Axiom"}
+is_a: GO:0007610 ! behavior
+property_value: IAO:0000589 "peer victimization process (PHASES)" xsd:string
+property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
+property_value: terms:created "2026-11-18T15:24:34Z" xsd:dateTime
+
+[Term]
 id: oboInOwl:Subset
 is_a: IAO:0000102 ! data about an ontology part
 property_value: isDefinedBy http://purl.obolibrary.org/obo/MF.owl
@@ -1312,7 +1972,7 @@ def: "Realises the human life function of an individual human behaviour." []
 property_value: isDefinedBy http://humanbehaviourchange.org/ontology/bcio.owl
 domain: BCIO:036000 ! individual human behaviour
 range: BCIO:036001 ! human life function
-is_a: BFO:0000055 ! realises
+is_a: BFO:0000055 ! realizes
 
 [Typedef]
 id: BCIOR:000013

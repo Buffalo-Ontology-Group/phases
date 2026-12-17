@@ -15,7 +15,7 @@
      xmlns:Property="https://www.wikidata.org/wiki/Property:"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/phases/solo.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/phases/releases/2026-02-25/solo.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/phases/releases/2026-12-17/solo.owl"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-7055-9158"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9189-9661"/>
@@ -28,7 +28,7 @@
         <terms:description>The Solitude Ontology contains terms for defining and classifying concepts related to solitude, including its dimensions, experiences, and outcomes. Its concepts and relationships support the development of tools and resources that enhance understanding of solitude. The Solitude Ontology is developed as a subset of (http://purl.obolibrary.org/obo/phases.owl). Issues and term requests can be submitted at (https://github.com/Buffalo-Ontology-Group/phases/issues).</terms:description>
         <terms:license>https://creativecommons.org/publicdomain/zero/1.0/</terms:license>
         <terms:title>Solitude Ontology</terms:title>
-        <owl:versionInfo>2026-02-25</owl:versionInfo>
+        <owl:versionInfo>2026-12-17</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -131,6 +131,12 @@
     <!-- http://purl.obolibrary.org/obo/IAO_0000412 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000412"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000589 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000589"/>
     
 
 
@@ -278,6 +284,12 @@
     
 
 
+    <!-- http://www.w3.org/2004/02/skos/core#closeMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+    
+
+
     <!-- http://www.w3.org/2004/02/skos/core#definition -->
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
@@ -310,18 +322,6 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-    
-
-
-    <!-- http://humanbehaviourchange.org/ontology/BCIO_006014 -->
-
-    <owl:Class rdf:about="http://humanbehaviourchange.org/ontology/BCIO_006014">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
-        <obo:IAO_0000114>Published</obo:IAO_0000114>
-        <obo:IAO_0000115>A &lt;mental disposition&gt; to perceive or experience oneself as isolated from and not meaningfully involved in social groups.</obo:IAO_0000115>
-        <rdfs:isDefinedBy rdf:resource="http://humanbehaviourchange.org/ontology/bcio.owl"/>
-        <rdfs:label>social alienation</rdfs:label>
-    </owl:Class>
     
 
 
@@ -567,104 +567,6 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/BFO_0000016 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000016">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000017"/>
-        <obo:BFO_0000179>disposition</obo:BFO_0000179>
-        <obo:BFO_0000180>Disposition</obo:BFO_0000180>
-        <obo:IAO_0000112 xml:lang="en">an atom of element X has the disposition to decay to an atom of element Y</obo:IAO_0000112>
-        <obo:IAO_0000112 xml:lang="en">certain people have a predisposition to colon cancer</obo:IAO_0000112>
-        <obo:IAO_0000112 xml:lang="en">children are innately disposed to categorize objects in certain ways.</obo:IAO_0000112>
-        <obo:IAO_0000112 xml:lang="en">the cell wall is disposed to filter chemicals in endocytosis and exocytosis</obo:IAO_0000112>
-        <obo:IAO_0000116 xml:lang="en">BFO 2 Reference: Dispositions exist along a strength continuum. Weaker forms of disposition are realized in only a fraction of triggering cases. These forms occur in a significant number of cases of a similar type.</obo:IAO_0000116>
-        <obo:IAO_0000600 xml:lang="en">b is a disposition means: b is a realizable entity &amp; b’s bearer is some material entity &amp; b is such that if it ceases to exist, then its bearer is physically changed, &amp; b’s realization occurs when and because this bearer is in some special physical circumstances, &amp; this realization occurs in virtue of the bearer’s physical make-up. (axiom label in BFO2 Reference: [062-002])</obo:IAO_0000600>
-        <obo:IAO_0000601 xml:lang="en">If b is a realizable entity then for all t at which b exists, b s-depends_on some material entity at t. (axiom label in BFO2 Reference: [063-002])</obo:IAO_0000601>
-        <obo:IAO_0000602>(forall (x t) (if (and (RealizableEntity x) (existsAt x t)) (exists (y) (and (MaterialEntity y) (specificallyDepends x y t))))) // axiom label in BFO2 CLIF: [063-002] </obo:IAO_0000602>
-        <obo:IAO_0000602>(forall (x) (if (Disposition x) (and (RealizableEntity x) (exists (y) (and (MaterialEntity y) (bearerOfAt x y t)))))) // axiom label in BFO2 CLIF: [062-002] </obo:IAO_0000602>
-        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
-        <rdfs:label xml:lang="en">disposition</rdfs:label>
-    </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000600"/>
-        <owl:annotatedTarget xml:lang="en">b is a disposition means: b is a realizable entity &amp; b’s bearer is some material entity &amp; b is such that if it ceases to exist, then its bearer is physically changed, &amp; b’s realization occurs when and because this bearer is in some special physical circumstances, &amp; this realization occurs in virtue of the bearer’s physical make-up. (axiom label in BFO2 Reference: [062-002])</owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/062-002"/>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000601"/>
-        <owl:annotatedTarget xml:lang="en">If b is a realizable entity then for all t at which b exists, b s-depends_on some material entity at t. (axiom label in BFO2 Reference: [063-002])</owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/063-002"/>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000602"/>
-        <owl:annotatedTarget>(forall (x t) (if (and (RealizableEntity x) (existsAt x t)) (exists (y) (and (MaterialEntity y) (specificallyDepends x y t))))) // axiom label in BFO2 CLIF: [063-002] </owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/063-002"/>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000602"/>
-        <owl:annotatedTarget>(forall (x) (if (Disposition x) (and (RealizableEntity x) (exists (y) (and (MaterialEntity y) (bearerOfAt x y t)))))) // axiom label in BFO2 CLIF: [062-002] </owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/062-002"/>
-    </owl:Axiom>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/BFO_0000017 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000017">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000020"/>
-        <obo:BFO_0000179>realizable</obo:BFO_0000179>
-        <obo:BFO_0000180>RealizableEntity</obo:BFO_0000180>
-        <obo:IAO_0000112 xml:lang="en">the disposition of this piece of metal to conduct electricity.</obo:IAO_0000112>
-        <obo:IAO_0000112 xml:lang="en">the disposition of your blood to coagulate</obo:IAO_0000112>
-        <obo:IAO_0000112 xml:lang="en">the function of your reproductive organs</obo:IAO_0000112>
-        <obo:IAO_0000112 xml:lang="en">the role of being a doctor</obo:IAO_0000112>
-        <obo:IAO_0000112 xml:lang="en">the role of this boundary to delineate where Utah and Colorado meet</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">A specifically dependent continuant  that inheres in continuant  entities and are not exhibited in full at every time in which it inheres in an entity or group of entities. The exhibition or actualization of a realizable entity is a particular manifestation, functioning or process that occurs under certain circumstances.</obo:IAO_0000115>
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/dron.owl"/>
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/envo.owl"/>
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/obi.owl"/>
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/obib.owl"/>
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/ogms.owl"/>
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/omrse.owl"/>
-        <obo:IAO_0000600 xml:lang="en">To say that b is a realizable entity is to say that b is a specifically dependent continuant that inheres in some independent continuant which is not a spatial region and is of a type instances of which are realized in processes of a correlated type. (axiom label in BFO2 Reference: [058-002])</obo:IAO_0000600>
-        <obo:IAO_0000601 xml:lang="en">All realizable dependent continuants have independent continuants that are not spatial regions as their bearers. (axiom label in BFO2 Reference: [060-002])</obo:IAO_0000601>
-        <obo:IAO_0000602>(forall (x t) (if (RealizableEntity x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (bearerOfAt y x t))))) // axiom label in BFO2 CLIF: [060-002] </obo:IAO_0000602>
-        <obo:IAO_0000602>(forall (x) (if (RealizableEntity x) (and (SpecificallyDependentContinuant x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (inheresIn x y)))))) // axiom label in BFO2 CLIF: [058-002] </obo:IAO_0000602>
-        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
-        <rdfs:label xml:lang="en">realizable</rdfs:label>
-        <rdfs:label xml:lang="en">realizable entity</rdfs:label>
-    </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000017"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000600"/>
-        <owl:annotatedTarget xml:lang="en">To say that b is a realizable entity is to say that b is a specifically dependent continuant that inheres in some independent continuant which is not a spatial region and is of a type instances of which are realized in processes of a correlated type. (axiom label in BFO2 Reference: [058-002])</owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/058-002"/>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000017"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000601"/>
-        <owl:annotatedTarget xml:lang="en">All realizable dependent continuants have independent continuants that are not spatial regions as their bearers. (axiom label in BFO2 Reference: [060-002])</owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/060-002"/>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000017"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000602"/>
-        <owl:annotatedTarget>(forall (x t) (if (RealizableEntity x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (bearerOfAt y x t))))) // axiom label in BFO2 CLIF: [060-002] </owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/060-002"/>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/BFO_0000017"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000602"/>
-        <owl:annotatedTarget>(forall (x) (if (RealizableEntity x) (and (SpecificallyDependentContinuant x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (inheresIn x y)))))) // axiom label in BFO2 CLIF: [058-002] </owl:annotatedTarget>
-        <obo:IAO_0010000 rdf:resource="http://purl.obolibrary.org/obo/bfo/axiom/058-002"/>
-    </owl:Axiom>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/BFO_0000019 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000019">
@@ -827,6 +729,179 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/COB_0000502 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/COB_0000502">
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/cob.owl"/>
+        <rdfs:label xml:lang="en">characteristic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/EMRO_0000000 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/EMRO_0000000">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0007610"/>
+        <obo:IAO_0000115>A behavioral response that includes overt action, cognitive response, verbal response, or physiological reaction in response to a situation or event, or internal process which evokes positive feelings, negative feelings, or surprise (i.e., emotional experiences).</obo:IAO_0000115>
+        <obo:IAO_0000589>emotion response process (EMRO)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9990-8331"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0002-0766-8455"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-11-24T20:50:19Z</terms:created>
+        <oboInOwl:hasExactSynonym>emotion</oboInOwl:hasExactSynonym>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/emro.owl"/>
+        <rdfs:label xml:lang="en">emotion response process</rdfs:label>
+        <skos:closeMatch>http://opendata.inrae.fr/PO2/Ontology/TransformON/c_5qTfIv</skos:closeMatch>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/GECKO_0000121</skos:closeMatch>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/NCIT_C54266</skos:closeMatch>
+        <skos:closeMatch>http://semanticscience.org/resource/SIO_000276</skos:closeMatch>
+        <skos:closeMatch>http://snomed.info/id/285854004</skos:closeMatch>
+        <skos:prefLabel>emotion response</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/EMRO_0004000 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/EMRO_0004000">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PATO_0001236"/>
+        <obo:IAO_0000115>A process quality that characterizes relatively stable, consistent, and enduring patterns of behavior, emotion, and cognition in response to stimuli.</obo:IAO_0000115>
+        <obo:IAO_0000589>personality trait characteristic (EMRO)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-06-05T19:34:58Z</terms:created>
+        <terms:description>Personality traits are inferred from a pattern of behaviors, attitudes, feelings, and habits in the individual.</terms:description>
+        <oboInOwl:hasExactSynonym>personality dimension</oboInOwl:hasExactSynonym>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/emro.owl"/>
+        <rdfs:label xml:lang="en">personality trait characteristic</rdfs:label>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/MF_0000203</skos:closeMatch>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/NCIT_C17713</skos:closeMatch>
+        <skos:closeMatch>http://www.ebi.ac.uk/efo/EFO_0004365</skos:closeMatch>
+        <skos:prefLabel>personality trait</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A process quality that characterizes relatively stable, consistent, and enduring patterns of behavior, emotion, and cognition in response to stimuli.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://dictionary.apa.org/personality-trait</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/EMRO_0004013 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/EMRO_0004013">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PATO_0000001"/>
+        <obo:IAO_0000115>A quality that charaterizes a person as being socially disengaged because there are not in physical proximity with other people.</obo:IAO_0000115>
+        <obo:IAO_0000589>physically socially isolated (EMRO)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-06-08T18:06:37Z</terms:created>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/emro.owl"/>
+        <rdfs:label xml:lang="en">physically socially isolated</rdfs:label>
+        <skos:closeMatch>http://id.nlm.nih.gov/mesh/D012934</skos:closeMatch>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/GSSO_003702</skos:closeMatch>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/NCIT_C21100</skos:closeMatch>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/SCDO_0001084</skos:closeMatch>
+        <skos:closeMatch>http://snomed.info/id/422650009</skos:closeMatch>
+        <skos:prefLabel>social isolation</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004013"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A quality that charaterizes a person as being socially disengaged because there are not in physical proximity with other people.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC10233527/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/EMRO_0004016 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/EMRO_0004016">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0007610"/>
+        <obo:IAO_0000115>A behavior response involving the removal of oneself from social interactions.</obo:IAO_0000115>
+        <obo:IAO_0000589>social withdrawal process (EMRO)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-06-08T20:47:51Z</terms:created>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/emro.owl"/>
+        <rdfs:label xml:lang="en">social withdrawal process</rdfs:label>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/MP_0001361</skos:closeMatch>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/NBO_0000565</skos:closeMatch>
+        <skos:closeMatch>http://snomed.info/id/105411000</skos:closeMatch>
+        <skos:prefLabel>social withdrawal</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004016"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A behavior response involving the removal of oneself from social interactions.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC3800115/</obo:IAO_0000119>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC8382207/#R10</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0003008 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0003008">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0032501"/>
+        <obo:IAO_0000115>A multicellular organismal process carried out by any of the organs or tissues in an organ system. An organ system is a regularly interacting or interdependent group of organs or tissues that work together to carry out a biological objective.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>organ system process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>GO:0003008</oboInOwl:id>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>system process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0003008"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A multicellular organismal process carried out by any of the organs or tissues in an organ system. An organ system is a regularly interacting or interdependent group of organs or tissues that work together to carry out a biological objective.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GOC:mtg_cardio</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0007610 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0007610">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0032501"/>
+        <obo:IAO_0000115>The internally coordinated responses (actions or inactions) of animals (individuals or groups) to internal or external stimuli, via a mechanism that involves nervous system activity.</obo:IAO_0000115>
+        <oboInOwl:created_by>jl</oboInOwl:created_by>
+        <oboInOwl:creation_date>2012-09-20T14:06:08Z</oboInOwl:creation_date>
+        <oboInOwl:hasAlternativeId>GO:0023032</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasAlternativeId>GO:0044708</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasAlternativeId>GO:0044709</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasDbXref>Wikipedia:Behavior</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>behavioral response to stimulus</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>behaviour</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>behavioural response to stimulus</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:hasRelatedSynonym>single-organism behavior</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:id>GO:0007610</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_agr"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_flybase_ribbon"/>
+        <rdfs:comment>1. Note that this term is in the subset of terms that should not be used for direct gene product annotation. Instead, select a child term or, if no appropriate child term exists, please request a new term. Direct annotations to this term may be amended during annotation reviews.
+2. While a broader definition of behavior encompassing plants and single cell organisms would be justified on the basis of some usage (see PMID:20160973 for discussion), GO uses a tight definition that limits behavior to animals and to responses involving the nervous system, excluding plant responses that GO classifies under development, and responses of unicellular organisms that has general classifications for covering the responses of cells in multicellular organisms (e.g. cell chemotaxis).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>behavior</rdfs:label>
+        <skos:prefLabel>behavioral response to stimulus</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0007610"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The internally coordinated responses (actions or inactions) of animals (individuals or groups) to internal or external stimuli, via a mechanism that involves nervous system activity.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GOC:ems</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:jl</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>ISBN:0395448956</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:20160973</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/GO_0008150 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0008150">
@@ -854,6 +929,7 @@
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_yeast"/>
         <rdfs:comment>Note that, in addition to forming the root of the biological process ontology, this term is recommended for the annotation of gene products whose biological process is unknown. When this term is used for annotation, it indicates that no information was available about the biological process of the gene product annotated as of the date the annotation was made; the evidence code &apos;no data&apos; (ND), is used to indicate this.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://humanbehaviourchange.org/ontology/bcio.owl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
         <rdfs:label>biological_process</rdfs:label>
     </owl:Class>
     <owl:Axiom>
@@ -861,6 +937,89 @@
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
         <owl:annotatedTarget>A biological process is the execution of a genetically-encoded biological module or program. It consists of all the steps required to achieve the specific biological objective of the module. A biological process is accomplished by a particular set of molecular functions carried out by specific gene products (or macromolecular complexes), often in a highly regulated manner and in a particular temporal sequence.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:pdt</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0032501 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0032501">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0008150"/>
+        <obo:IAO_0000115>Any biological process, occurring at the level of a multicellular organism, pertinent to its function.</obo:IAO_0000115>
+        <obo:IAO_0000233 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://github.com/geneontology/go-ontology/issues/27189</obo:IAO_0000233>
+        <oboInOwl:created_by>jl</oboInOwl:created_by>
+        <oboInOwl:creation_date>2012-09-19T16:07:47Z</oboInOwl:creation_date>
+        <oboInOwl:hasAlternativeId>GO:0044707</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasAlternativeId>GO:0050874</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasExactSynonym>organismal physiological process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:hasRelatedSynonym>single-multicellular organism process</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:id>GO:0032501</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_pir"/>
+        <rdfs:comment>Note that this term is in the subset of terms that should not be used for direct gene product annotation. Instead, select a child term or, if no appropriate child term exists, please request a new term. Direct annotations to this term may be amended during annotation QC.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>multicellular organismal process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0032501"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Any biological process, occurring at the level of a multicellular organism, pertinent to its function.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GOC:curators</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:dph</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:isa_complete</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:tb</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0050877 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0050877">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0003008"/>
+        <obo:IAO_0000115>An organ system process carried out by any of the organs or tissues of the neurological system.</obo:IAO_0000115>
+        <obo:IAO_0000233 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://github.com/geneontology/go-ontology/issues/13824</obo:IAO_0000233>
+        <oboInOwl:hasExactSynonym>neurological system process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>neurophysiological process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:hasRelatedSynonym>pan-neural process</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:id>GO:0050877</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_agr"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_chembl"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_flybase_ribbon"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_generic"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_pir"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>nervous system process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0050877"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An organ system process carried out by any of the organs or tissues of the neurological system.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GOC:ai</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>GOC:mtg_cardio</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/GO_0050890 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0050890">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050877"/>
+        <obo:IAO_0000115>The operation of the mind by which an organism becomes aware of objects of thought or perception; it includes the mental activities associated with thinking, learning, and memory.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>Wikipedia:Cognition</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>biological_process</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>GO:0050890</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/go#goslim_drosophila"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/go.owl"/>
+        <rdfs:label>cognition</rdfs:label>
+        <skos:prefLabel>cognitive process</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The operation of the mind by which an organism becomes aware of objects of thought or perception; it includes the mental activities associated with thinking, learning, and memory.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>ISBN:0721619908</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -1117,47 +1276,6 @@ A &apos;mental process&apos; is a subclass of &apos;bodily process&apos;, as men
     
 
 
-    <!-- http://purl.obolibrary.org/obo/MF_0000032 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MF_0000032">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
-        <obo:IAO_0000112>&quot;Internal environment&quot; in the PRIME theory</obo:IAO_0000112>
-        <obo:IAO_0000114>External</obo:IAO_0000114>
-        <obo:IAO_0000115>A &lt;disposition&gt; that inheres in some extended organism.</obo:IAO_0000115>
-        <obo:IAO_0000115>A bodily disposition is a disposition that inheres in some extended organism. Examples are: my disposition to catch a cold when exposed to a virus, my ability to speak the English language.</obo:IAO_0000115>
-        <obo:IAO_0000115>A disposition that inheres in some extended organism.</obo:IAO_0000115>
-        <obo:IAO_0000118>personal disposition</obo:IAO_0000118>
-        <rdfs:comment>Bodily disposition includes features that can be used in a specific context, such as a person&apos;s strength, but not a person&apos;s weight. A person has a specific weight independent of the circumstances they are in.</rdfs:comment>
-        <rdfs:comment>Extended organism refers to an organism and its microbiome (e.g., the bacteria that live in one&apos;s digestive system)
-
-Bodily disposition would include features, such as a person&apos;s strength (which can be used in a specific context), but not weight. A person would have a certain weight independent of most circumstances they are in.</rdfs:comment>
-        <rdfs:comment>Extended organism refers to an organism and its microbiome (e.g., the bacteria that live in one&apos;s digestive system).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://humanbehaviourchange.org/ontology/bcio.owl"/>
-        <rdfs:label>bodily disposition</rdfs:label>
-        <rdfs:label xml:lang="en">bodily disposition</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/MF_0000033 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MF_0000033">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000032"/>
-        <obo:IAO_0000112> &quot;Psychological&quot; in the Health Promotion Model</obo:IAO_0000112>
-        <obo:IAO_0000112>&quot;Psychological factors&quot; in the I-Change Model</obo:IAO_0000112>
-        <obo:IAO_0000114>External</obo:IAO_0000114>
-        <obo:IAO_0000115>A &lt;bodily disposition&gt; that is realized in a mental process.</obo:IAO_0000115>
-        <obo:IAO_0000115>A bodily disposition that is realized in a mental process.</obo:IAO_0000115>
-        <obo:IAO_0000115>A mental disposition is a bodily disposition that is realized in a mental process. </obo:IAO_0000115>
-        <rdfs:comment>&apos;Mental disposition&apos; is a subclass of &apos;bodily disposition&apos;, as mental dispositions occur in the body.</rdfs:comment>
-        <rdfs:comment>Mental disposition&apos; is a subclass of &apos;bodily disposition&apos;, as mental dispositions occur in the body.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://humanbehaviourchange.org/ontology/bcio.owl"/>
-        <rdfs:label>mental disposition</rdfs:label>
-        <rdfs:label xml:lang="en">mental disposition</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/MF_0000074 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MF_0000074">
@@ -1200,10 +1318,58 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     
 
 
+    <!-- http://purl.obolibrary.org/obo/PATO_0000001 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000001">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000502"/>
+        <obo:IAO_0000115>A dependent entity that inheres in a bearer by virtue of how the bearer is related to other entities</obo:IAO_0000115>
+        <oboInOwl:hasAlternativeId>PATO:0000072</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasOBONamespace>quality</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>PATO:0000001</oboInOwl:id>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/pato.owl"/>
+        <rdfs:label>quality</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PATO_0000001"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A dependent entity that inheres in a bearer by virtue of how the bearer is related to other entities</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PATOC:GVG</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0001236 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001236">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PATO_0000001"/>
+        <obo:IAO_0000115>A quality which inheres in an process.</obo:IAO_0000115>
+        <oboInOwl:hasAlternativeId>PATO:0001239</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasAlternativeId>PATO:0001240</oboInOwl:hasAlternativeId>
+        <oboInOwl:hasExactSynonym>quality of a process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>quality of occurrent</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>quality of process</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>relational quality of occurrent</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>quality</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>PATO:0001236</oboInOwl:id>
+        <rdfs:comment>See comments of relational quality of a physical entity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/pato.owl"/>
+        <rdfs:label>process quality</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PATO_0001236"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A quality which inheres in an process.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PATOC:GVG</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/PHASES_0000005 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000005">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000031"/>
+        <obo:IAO_0000115>A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity.</obo:IAO_0000115>
+        <obo:IAO_0000589>cognitive appraisal representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1211,8 +1377,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">cognitive appraisal representational pattern quality</rdfs:label>
-        <skos:definition>A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity.</skos:definition>
+        <rdfs:label>cognitive appraisal representational pattern quality</rdfs:label>
         <skos:prefLabel>appraisal quality</skos:prefLabel>
     </owl:Class>
     
@@ -1222,6 +1387,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000006">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000005"/>
+        <obo:IAO_0000115>A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves.</obo:IAO_0000115>
+        <obo:IAO_0000589>self-appraisal representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1229,8 +1396,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">self-appraisal representational pattern quality</rdfs:label>
-        <skos:definition xml:lang="en">A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves.</skos:definition>
+        <rdfs:label>self-appraisal representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1239,6 +1405,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000007">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000006"/>
+        <obo:IAO_0000115>A self-appraisal representational pattern quality consisting of an evaluation of the agent&apos;s capability to achieve objectives or satisfy desires.</obo:IAO_0000115>
+        <obo:IAO_0000589>self-efficacy representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1246,8 +1414,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">self-efficacy representational pattern quality</rdfs:label>
-        <skos:definition xml:lang="en">A self-appraisal representational pattern quality consisting of an evaluation of the agent&apos;s capability to achieve objectives or satisfy desires.</skos:definition>
+        <rdfs:label>self-efficacy representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1256,6 +1423,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000008">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <obo:IAO_0000115>An information content entity representing an abstract, unobservable, hypothetical entity inferred from postulated thoughts and observable behaviors, representing patterns of psychologically related phenomena.</obo:IAO_0000115>
+        <obo:IAO_0000589>psychological construct information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1263,9 +1432,15 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">psychological construct information content entity</rdfs:label>
-        <skos:prefLabel xml:lang="en">psychological construct</skos:prefLabel>
+        <rdfs:label>psychological construct information content entity</rdfs:label>
+        <skos:prefLabel>psychological construct</skos:prefLabel>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000008"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An information content entity representing an abstract, unobservable, hypothetical entity inferred from postulated thoughts and observable behaviors, representing patterns of psychologically related phenomena.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://www.sciencedirect.com/science/article/pii/S0160289624000266</obo:IAO_0000119>
+    </owl:Axiom>
     
 
 
@@ -1273,6 +1448,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000009">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000008"/>
+        <obo:IAO_0000115>A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego.</obo:IAO_0000115>
+        <obo:IAO_0000589>psychoanalytic psychological identity construct information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1280,8 +1457,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">psychoanalytic psychological identity construct information content entity</rdfs:label>
-        <skos:definition xml:lang="en">A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego.</skos:definition>
+        <rdfs:label>psychoanalytic psychological identity construct information content entity</rdfs:label>
         <skos:prefLabel>psychoanalytic psychological identity construct</skos:prefLabel>
     </owl:Class>
     
@@ -1291,6 +1467,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000010">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000036"/>
+        <obo:IAO_0000115>A personal identity quality formed as a result of the agent&apos;s performative behaviors as influencing and influenced by the formation of one&apos;s psychological identity.</obo:IAO_0000115>
+        <obo:IAO_0000589>performative identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1298,25 +1476,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">performative identity quality</rdfs:label>
-        <skos:definition xml:lang="en">A personal identity quality formed as a result of the agent&apos;s performative behaviors as influencing and influenced by the formation of one&apos;s psychological identity.</skos:definition>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/PHASES_0000011 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000011">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
-        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
-        <terms:created>2025-06-14T22:20:08Z</terms:created>
-        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social withdrawal disposition</rdfs:label>
-        <skos:definition xml:lang="en">A mental disposition that, if realized, is realized in the consistent avoidance of social interactions with both familiar and unfamiliar peers due to psychological traits such as social fear or anxiety.</skos:definition>
-        <skos:prefLabel>social withdrawal</skos:prefLabel>
+        <rdfs:label>performative identity quality</rdfs:label>
     </owl:Class>
     
 
@@ -1324,15 +1484,16 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <!-- http://purl.obolibrary.org/obo/PHASES_0000021 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000021">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115 xml:lang="en">A cognitive process of intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals.</obo:IAO_0000115>
+        <obo:IAO_0000589>elective solitude (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">elective solitude disposition</rdfs:label>
-        <skos:definition xml:lang="en">A mental disposition that, if realized, is realized in intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals.</skos:definition>
+        <rdfs:label xml:lang="en">elective solitude</rdfs:label>
         <skos:prefLabel>elective solitude</skos:prefLabel>
     </owl:Class>
     
@@ -1341,15 +1502,16 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <!-- http://purl.obolibrary.org/obo/PHASES_0000022 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000022">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000020"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <obo:IAO_0000115>A personality trait characteristic associated with being physically or socially alone due to external constraints or circumstances, and not by personal choice.</obo:IAO_0000115>
+        <obo:IAO_0000589>imposed solitude trait characteristic (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">imposed solitude characteristic</rdfs:label>
-        <skos:definition xml:lang="en">A characteristic of a person that is physically or socially alone due to external constraints or circumstances, and not by personal choice.</skos:definition>
+        <rdfs:label>imposed solitude trait characteristic</rdfs:label>
         <skos:prefLabel>imposed solitude</skos:prefLabel>
     </owl:Class>
     
@@ -1358,15 +1520,16 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <!-- http://purl.obolibrary.org/obo/PHASES_0000023 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000023">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115 xml:lang="en">A cognitive process of retaining a sense of social presence without direct social engagement with others in a public or semi-public space.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">ambient sociability (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">ambient sociability disposition</rdfs:label>
-        <skos:definition xml:lang="en">A mental disposition that is realized in retaining the sense of social presence without direct social engagement with others in a public or semi-public space.</skos:definition>
+        <rdfs:label xml:lang="en">ambient sociability</rdfs:label>
         <skos:prefLabel>ambient sociability</skos:prefLabel>
     </owl:Class>
     
@@ -1376,6 +1539,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000024">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0008150"/>
+        <obo:IAO_0000115>A biological process in which functional ability, emotional well-being, and social engagement are maintained in later life, relative to cultural and personal expectations.</obo:IAO_0000115>
+        <obo:IAO_0000589>healthy aging process (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1384,8 +1549,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:description>Healthy aging is the process of preserving and enhancing one’s independence, physical and mental well-being, and overall quality of life. It involves the mental, emotional, and cognitive wellness.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">healthy aging process</rdfs:label>
-        <skos:definition xml:lang="en">A biological process that is realized in maintaining functional ability, emotional well-being, and social engagement in later life, relative to cultural and personal expectations.</skos:definition>
+        <rdfs:label>healthy aging process</rdfs:label>
         <skos:prefLabel>healthy aging</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
@@ -1401,6 +1565,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000025">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000008"/>
+        <obo:IAO_0000115>A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well.</obo:IAO_0000115>
+        <obo:IAO_0000589>successful aging construct information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1408,27 +1574,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">successful aging construct information content entity</rdfs:label>
-        <skos:definition xml:lang="en">A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well.</skos:definition>
+        <rdfs:label>successful aging construct information content entity</rdfs:label>
         <skos:prefLabel>successful aging construct</skos:prefLabel>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/PHASES_0000026 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000026">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
-        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
-        <terms:created>2025-06-14T22:20:08Z</terms:created>
-        <terms:description>Aloneliness is conceptualized as the negative feelings that arise from the perception that one is not spending enough time alone.</terms:description>
-        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">aloneliness disposition</rdfs:label>
-        <skos:definition xml:lang="en">A mental disposition that, if realized, is realized in experiencing discomfort or distress due to a perceived lack of desired time alone.</skos:definition>
-        <skos:prefLabel>aloneliness</skos:prefLabel>
     </owl:Class>
     
 
@@ -1436,34 +1583,17 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <!-- http://purl.obolibrary.org/obo/PHASES_0000027 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000027">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115 xml:lang="en">A cognitive process of having reduced motivation to engage in or maintain social relationships, often without distress or social fear.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">social detachment (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created>2025-06-14T22:20:08Z</terms:created>
-        <terms:description>When a person socialy withdrawls, he or she retreats from interpersonal relationships, usually accompanied by an attitude of indifference, detachment, and aloofness. Social withdrawal is often associated with disorders such as schizophrenia, autism spectrum disorder, and depression.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social detachment disposition</rdfs:label>
-        <skos:definition xml:lang="en">A mental disposition that, if realized, is realized in reduced motivation to engage in or maintain social relationships, often without distress or social fear.</skos:definition>
+        <rdfs:label xml:lang="en">social detachment</rdfs:label>
         <skos:prefLabel>social detachment</skos:prefLabel>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/PHASES_0000028 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000028">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
-        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
-        <terms:created>2025-06-14T22:20:08Z</terms:created>
-        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">shyness behavior disposition</rdfs:label>
-        <skos:definition xml:lang="en">A mental disposition to social anxiety that, if realized, is realized in the inhibition of behavior during potential social interaction due to fear of negative evaluation.</skos:definition>
-        <skos:prefLabel>shyness</skos:prefLabel>
     </owl:Class>
     
 
@@ -1471,15 +1601,18 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <!-- http://purl.obolibrary.org/obo/PHASES_0000029 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000029">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115 xml:lang="en">A cognitive process characterized by seeking out and enjoying time spent alone for reflection, creativity, or restoration.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">solitude affinity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created>2025-06-14T22:20:08Z</terms:created>
+        <oboInOwl:hasExactSynonym>affinity for aloneness</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>affinity for solitude</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">solitude affinity disposition</rdfs:label>
-        <skos:definition xml:lang="en">A mental disposition that, if realized, is realized in seeking out and enjoying time spent alone for reflection, creativity, or restoration.</skos:definition>
+        <rdfs:label xml:lang="en">solitude affinity</rdfs:label>
         <skos:prefLabel>solitude affinity</skos:prefLabel>
     </owl:Class>
     
@@ -1489,7 +1622,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000030">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
-        <obo:IAO_0000115 xml:lang="en">A quality that concretizes some information content entity.</obo:IAO_0000115>
+        <obo:IAO_0000115>A quality that concretizes some information content entity.</obo:IAO_0000115>
+        <obo:IAO_0000589>representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1498,7 +1632,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:description>A quality that represents something information content entity, made up of different parts arranged in a certain way to form a whole, and is a characteristic of something, whether it’s physical or abstract.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">representational pattern quality</rdfs:label>
+        <rdfs:label>representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1508,6 +1642,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000031">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000032"/>
         <obo:IAO_0000115>A mental representational pattern quality that has mind-to-world direction of fit.</obo:IAO_0000115>
+        <obo:IAO_0000589>cognitive representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1516,7 +1651,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:description>A mental representation that represents an information content entity, made up of different parts arranged in a specific way to form a whole, and is a characteristic of something, physical or abstract, invovling skills involved in tasks related to perception, learning, memory, understanding, awareness, reasoning, judgment, intuition, and language.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">cognitive representational pattern quality</rdfs:label>
+        <rdfs:label>cognitive representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1525,7 +1660,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000032">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000030"/>
-        <obo:IAO_0000115 xml:lang="en">A representational pattern quality that specifically depends on the cognitive system of its bearer.</obo:IAO_0000115>
+        <obo:IAO_0000115>A representational pattern quality that specifically depends on the cognitive system of its bearer.</obo:IAO_0000115>
+        <obo:IAO_0000589>mental representational pattern quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1534,7 +1670,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:description>A hypothetical entity representing a perception, thought, memory, or something similar during mental processes, made up of separate parts arranged in a way that forms a whole, and being a characteristic of something, whether physical or abstract.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">mental representational pattern quality</rdfs:label>
+        <rdfs:label>mental representational pattern quality</rdfs:label>
     </owl:Class>
     
 
@@ -1543,7 +1679,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000036">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000075"/>
-        <obo:IAO_0000115 xml:lang="en">A mental quality that is defined by (a) a set of physical, psychological, and interpersonal characteristics that is not wholly shared with any other person and (b) a range of affiliations (e.g., ethnicity) and social roles.</obo:IAO_0000115>
+        <obo:IAO_0000115>A mental quality that is defined by (a) a set of physical, psychological, and interpersonal characteristics that is not wholly shared with any other person and (b) a range of affiliations (e.g., ethnicity) and social roles.</obo:IAO_0000115>
+        <obo:IAO_0000589>personal identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1551,7 +1688,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">personal identity quality</rdfs:label>
+        <rdfs:label>personal identity quality</rdfs:label>
         <skos:altLabel xml:lang="en">self-concept</skos:altLabel>
         <skos:prefLabel>personal identity</skos:prefLabel>
     </owl:Class>
@@ -1562,7 +1699,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000038">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000036"/>
-        <obo:IAO_0000115 xml:lang="en">A personal identity quality consisting of the internalized, evolving, story of oneself that individuals construct to make sense and meaning out of life.</obo:IAO_0000115>
+        <obo:IAO_0000115>A personal identity quality consisting of the internalized, evolving, story of oneself that individuals construct to make sense and meaning out of life.</obo:IAO_0000115>
+        <obo:IAO_0000589>narrative identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1570,7 +1708,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">narrative identity quality</rdfs:label>
+        <rdfs:label>narrative identity quality</rdfs:label>
     </owl:Class>
     
 
@@ -1579,7 +1717,8 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000039">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000036"/>
-        <obo:IAO_0000115 xml:lang="en">A personal identity quality consisting of the recognition of oneself as a persisting entity, resulting from the integration of one&apos;s ego-ideal, life roles, and adjustments to reality.</obo:IAO_0000115>
+        <obo:IAO_0000115>A personal identity quality consisting of the recognition of oneself as a persisting entity, resulting from the integration of one&apos;s ego-ideal, life roles, and adjustments to reality.</obo:IAO_0000115>
+        <obo:IAO_0000589>ego identity quality (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1588,7 +1727,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:description>Ego identity may also be understood as an adaptive accomplishment or achievement of the individual vis-a-vis his social environment. Specifically, it is the adaptation of the individual&apos;s special skills, capacities, and strengths to the prevailing role structure of the society in which he lives.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">ego identity quality</rdfs:label>
+        <rdfs:label>ego identity quality</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000039"/>
@@ -1602,17 +1741,19 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <!-- http://purl.obolibrary.org/obo/PHASES_0000042 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000042">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0000008"/>
-        <obo:IAO_0000115 xml:lang="en">A psychological construct that is putatively about biologically-based dispositions to avoid others due to social fears and anxieties</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <obo:IAO_0000115>A personality trait characteristic associated with a tendency to withdraw from social interactions due to social anxiety.</obo:IAO_0000115>
+        <obo:IAO_0000118>anxious solitude</obo:IAO_0000118>
+        <obo:IAO_0000589>anxious withdrawal trait characteristic (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created>2025-06-14T22:20:08Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:comment xml:lang="en">How are behavioral inhibition and anxious-solitude related to and distinct from solitude? (anxious-solitude, and behavioral inhibition are all constructs reflecting biologically-based dispositions to avoid others due to social fears and anxieties)</rdfs:comment>
-        <rdfs:label xml:lang="en">anxious solitude construct information content entity</rdfs:label>
-        <skos:prefLabel>anxious solitude construct</skos:prefLabel>
+        <rdfs:comment>How are behavioral inhibition and anxious-solitude related to and distinct from solitude? (anxious-solitude, and behavioral inhibition are all constructs reflecting biologically-based dispositions to avoid others due to social fears and anxieties)</rdfs:comment>
+        <rdfs:label>anxious withdrawal trait characteristic</rdfs:label>
+        <skos:prefLabel>anxious withdrawal</skos:prefLabel>
     </owl:Class>
     
 
@@ -1622,6 +1763,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0000046">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000033"/>
         <obo:IAO_0000115>A directive information content entity that prescribes any of various established rules, methods, procedures, and practices which have been accepted as guides for social conduct over a relatively long period.</obo:IAO_0000115>
+        <obo:IAO_0000589>social convention directive information entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1630,7 +1772,7 @@ Bodily disposition would include features, such as a person&apos;s strength (whi
         <terms:description>A process during which someone behaves according to established rules, methods, procedures, and practices that have been accepted as guides for social conduct over a relatively long period.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social convention directive information entity</rdfs:label>
+        <rdfs:label>social convention directive information entity</rdfs:label>
         <skos:definition>Everyone conforms to R
 Everyone believes others conform to R
 This belief gives everyone a good reason to conform to R himself 
@@ -1651,54 +1793,27 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     <!-- http://purl.obolibrary.org/obo/PHASES_0002000 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002000">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
-        <obo:IAO_0000115>A mental disposition that, if realized, is realized in being physical alone or in lacking social interactions, whether desired or not.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0000000"/>
+        <obo:IAO_0000115>An emotion process characterized by being physically alone or lacking social interaction, whether desired or not.</obo:IAO_0000115>
+        <obo:IAO_0000589>solitude process (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-05T17:49:47+00:00</terms:created>
+        <oboInOwl:hasExactSynonym>aloneness</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:comment xml:lang="en">Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie</rdfs:comment>
-        <rdfs:comment xml:lang="en">What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment.</rdfs:comment>
-        <rdfs:label>solitude behavior disposition</rdfs:label>
-        <skos:prefLabel xml:lang="en">solitude</skos:prefLabel>
+        <rdfs:comment>-Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie
+
+- What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment.</rdfs:comment>
+        <rdfs:label>solitude process</rdfs:label>
+        <skos:prefLabel>solitude</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002000"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>A mental disposition that, if realized, is realized in being physical alone or in lacking social interactions, whether desired or not.</owl:annotatedTarget>
+        <owl:annotatedTarget>An emotion process characterized by being physically alone or lacking social interaction, whether desired or not.</owl:annotatedTarget>
         <obo:IAO_0000119>Oliveira, J., Guerra, S., Sousa, L., &amp; Ribeiro, O. (2024). Solitude in old age: a scoping review of conceptualisations, associated factors and impacts. Aging &amp; Mental Health, 29(2), 220–227. https://doi.org/10.1080/13607863.2024.2379408</obo:IAO_0000119>
-    </owl:Axiom>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/PHASES_0002002 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002002">
-        <rdfs:subClassOf rdf:resource="http://humanbehaviourchange.org/ontology/BCIO_006014"/>
-        <obo:IAO_0000115>Social alienation that, if realized, is realized in being physically alone and desiring not to be.</obo:IAO_0000115>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
-        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
-        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:16:23+00:00</terms:created>
-        <terms:description>Social isolation ranges from the voluntary withdrawal from social interaction, where an individual chooses to disengage for personal or situational reasons to involuntary isolation, where separation from others is imposed externally or occurs against th eindividual&apos;s will.</terms:description>
-        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social isolation behavior disposition</rdfs:label>
-        <skos:prefLabel>social isolation</skos:prefLabel>
-    </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002002"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>Social alienation that, if realized, is realized in being physically alone and desiring not to be.</owl:annotatedTarget>
-        <obo:IAO_0000119>https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected</obo:IAO_0000119>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002002"/>
-        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>Social isolation ranges from the voluntary withdrawal from social interaction, where an individual chooses to disengage for personal or situational reasons to involuntary isolation, where separation from others is imposed externally or occurs against th eindividual&apos;s will.</owl:annotatedTarget>
-        <terms:source>Biordi, D. L., &amp; Nicholson, N. R. (2013). Social isolation. Chronic illness: Impact and intervention, 97-132.</terms:source>
     </owl:Axiom>
     
 
@@ -1736,13 +1851,14 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002004">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115>An information content entity that is a principle or body of interrelated principles that purports to explain or predict a number of interrelated phenomena.</obo:IAO_0000115>
+        <obo:IAO_0000589>theory information content entity (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:20:31+00:00</terms:created>
-        <rdfs:label xml:lang="en">theory information content entity</rdfs:label>
-        <skos:prefLabel xml:lang="en">theory</skos:prefLabel>
+        <rdfs:label>theory information content entity</rdfs:label>
+        <skos:prefLabel>theory</skos:prefLabel>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002004"/>
@@ -1758,6 +1874,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002005">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002004"/>
         <obo:IAO_0000115>A theory that summarizes and explains mental and behavioral patterns within the context of society and culture.</obo:IAO_0000115>
+        <obo:IAO_0000589>psychological theory (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
@@ -1765,7 +1882,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:20:56+00:00</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">psychological theory</rdfs:label>
+        <rdfs:label>psychological theory</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002005"/>
@@ -1784,20 +1901,439 @@ Each of the preceding factors are in principle common knowledge</skos:definition
     
 
 
-    <!-- http://purl.obolibrary.org/obo/phases.owl/PHASES_0000051 -->
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002050 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/phases.owl/PHASES_0000051">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
-        <obo:IAO_0000115 xml:lang="en">A process in which an individual objectively lacks social connection such that there is little or no opportunity for social interaction.</obo:IAO_0000115>
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002050">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004016"/>
+        <obo:IAO_0000115 xml:lang="en">A social withdrawal process of staying at home for a long period without taking part in any social activities, such as attending school, working, or socializing with friends.</obo:IAO_0000115>
+        <obo:IAO_0000589>hikikomori (PHASES)</obo:IAO_0000589>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
         <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
-        <terms:contributor rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
-        <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
-        <terms:created>2025-06-14T22:20:08Z</terms:created>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T12:20:55Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social isolation process</rdfs:label>
-        <skos:prefLabel>social isolation state</skos:prefLabel>
+        <rdfs:label>hikikomori</rdfs:label>
+        <skos:closeMatch>http://id.nlm.nih.gov/mesh/C000711527</skos:closeMatch>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002050"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A social withdrawal process of staying at home for a long period without taking part in any social activities, such as attending school, working, or socializing with friends.</owl:annotatedTarget>
+        <obo:IAO_0000119>Kaneko, S. (2006). Japan’s ‘Socially Withdrawn Youths’ and Time Constraints in Japanese Society: Management and conceptualization of time in a support group for ‘hikikomori’: Management and conceptualization of time in a support group for ‘hikikomori’. Time &amp; Society, 15(2-3), 233-249. https://doi.org/10.1177/0961463X06067034</obo:IAO_0000119>
+        <obo:IAO_0000119>Teo AR, Gaw AC. Hikikomori, a Japanese culture-bound syndrome of social withdrawal?: A proposal for DSM-5. J Nerv Ment Dis. 2010 Jun;198(6):444-9. doi: 10.1097/NMD.0b013e3181e086b1. PMID: 20531124; PMCID: PMC4912003.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4912003/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002051 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002051">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0007610"/>
+        <obo:IAO_0000115>A behavioral process in which an individual is rejected, ignored or excluded by a group.</obo:IAO_0000115>
+        <obo:IAO_0000589>ostracism process (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T12:25:55Z</terms:created>
+        <terms:description>Ostracism, being ignored and excluded, causes social pain and threatens fundamental human needs of belonging, self-esteem, control, and meaningful existence.</terms:description>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>ostracism process</rdfs:label>
+        <skos:closeMatch>http://id.nlm.nih.gov/mesh/D000091488</skos:closeMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002051"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A behavioral process in which an individual is rejected, ignored or excluded by a group.</owl:annotatedTarget>
+        <obo:IAO_0000119>Lei Y, Li M, Lin C, Zhang C, Yu Z. The effect of ostracism on social withdrawal behavior: the mediating role of self-esteem and the moderating role of rejection sensitivity. Front Psychol. 2024 Aug 6;15:1411697. doi: 10.3389/fpsyg.2024.1411697. PMID: 39171229; PMCID: PMC11337101.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11337101/#ref62</obo:IAO_0000119>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002051"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>Ostracism, being ignored and excluded, causes social pain and threatens fundamental human needs of belonging, self-esteem, control, and meaningful existence.</owl:annotatedTarget>
+        <terms:source>Ren, D., Wesselmann, E., &amp; Williams, K. D. (2016). Evidence for Another Response to Ostracism: Solitude Seeking: Solitude Seeking. Social Psychological and Personality Science, 7(3), 204-212. https://doi.org/10.1177/1948550615616169</terms:source>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002052 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002052">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <obo:IAO_0000115>A personality trait characteristic associated with a tendency to seek solitude over others’ company, regardless of the reasons for wanting time alone.</obo:IAO_0000115>
+        <obo:IAO_0000118>affinity for solitude</obo:IAO_0000118>
+        <obo:IAO_0000589>preference for solitude trait characteristic (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T12:28:54Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>preference for solitude trait characteristic</rdfs:label>
+        <skos:prefLabel>preference for solitude</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002052"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A personality trait characteristic associated with a tendency to seek solitude over others’ company, regardless of the reasons for wanting time alone.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002053 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002053">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <obo:IAO_0000115>A personality trait characteristic that consists of an aversion to spending time alone.</obo:IAO_0000115>
+        <obo:IAO_0000118>aversion to aloneness</obo:IAO_0000118>
+        <obo:IAO_0000589>aversion for solitude trait characteristic (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T12:33:00Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>aversion for solitude trait characteristic</rdfs:label>
+        <skos:prefLabel>aversion for solitude</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002053"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A personality trait characteristic that consists of an aversion to spending time alone.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://www.sciencedirect.com/science/article/pii/S0191886909003183</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002054 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002054">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <obo:IAO_0000115>A personality trait characteristic that consists of a preference for solitude and solitary activities, driven by an intrinsic motivation to spend time alone because of its positive appeal, rather than social fear, social-evaluation concerns, sadness, lethargy, a need for privacy, or avoidance of unpleasant social circumstances.</obo:IAO_0000115>
+        <obo:IAO_0000589>unsociability trait characteristic (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T12:39:58Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">unsociability trait characteristic</rdfs:label>
+        <skos:prefLabel>unsociability</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002054"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A personality trait characteristic that consists of a preference for solitude and solitary activities, driven by an intrinsic motivation to spend time alone because of its positive appeal, rather than social fear, social-evaluation concerns, sadness, lethargy, a need for privacy, or avoidance of unpleasant social circumstances.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://www.sciencedirect.com/science/article/pii/S0732118X17301800</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002056 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002056">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115>A cognitive process that shapes how people experience loneliness, demonstrating how their mindset about solitude influences whether it feels isolating or restorative.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">belief about solitude (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T12:45:35Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">belief about solitude</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002056"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A cognitive process that shapes how people experience loneliness, demonstrating how their mindset about solitude influences whether it feels isolating or restorative.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://isr.umich.edu/news-events/news-releases/the-loneliness-paradox-being-alone-may-not-be-so-bad/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002057 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002057">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002000"/>
+        <obo:IAO_0000115>A solitude process in which individuals feel positively connected with themselves and are less influenced by the reality of their relationships or their expectations of others.</obo:IAO_0000115>
+        <obo:IAO_0000589>positive solitude (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T12:47:25Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>positive solitude process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002057"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A solitude process in which individuals feel positively connected with themselves and are less influenced by the reality of their relationships or their expectations of others.</owl:annotatedTarget>
+        <obo:IAO_0000119>Fan Z, Shi X, Lu X, Zhang J, Li L. Impact of self-stigma of loneliness on psychological distress in older adults: mediation effect of relative deprivation and moderation effect of positive solitude. BMC Geriatr. 2025 May 3;25(1):309. doi: 10.1186/s12877-025-05904-x. PMID: 40319272; PMCID: PMC12049774.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12049774/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002058 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002058">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002000"/>
+        <obo:IAO_0000115 xml:lang="en">A solitude process of being both physically separated from others and inwardly focused.</obo:IAO_0000115>
+        <obo:IAO_0000589>complete solitude (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T13:04:00Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>complete solitude process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002058"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A solitude process of being both physically separated from others and inwardly focused.</owl:annotatedTarget>
+        <obo:IAO_0000119>Weinstein N, Hansen H, Nguyen TV. Definitions of Solitude in Everyday Life. Pers Soc Psychol Bull. 2023 Dec;49(12):1663-1678. doi: 10.1177/01461672221115941. Epub 2022 Sep 3. PMID: 36062325; PMCID: PMC10637102.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002061 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002061">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0007610"/>
+        <obo:IAO_0000115>A behavioral process that include activities such as watching television, reading, and other hobbies that are often carried out alone.</obo:IAO_0000115>
+        <obo:IAO_0000589>solitary activity process (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T14:11:34Z</terms:created>
+        <oboInOwl:hasRelatedSynonym>solo experience</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>solitary activity process</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002061"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A behavioral process that include activities such as watching television, reading, and other hobbies that are often carried out alone.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://academic.oup.com/psychsocgerontology/article/75/7/1585/5398326?login=true</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002064 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002064">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115>A cognitive process of navigating the domain of solitude and benefiting from time alone, which may require specific psychological resources or abilities.</obo:IAO_0000115>
+        <obo:IAO_0000589>solitude skill (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T14:21:52Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">solitude skill</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002064"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A cognitive process of navigating the domain of solitude and benefiting from time alone, which may require specific psychological resources or abilities.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://psycnet.apa.org/fulltext/2022-13504-001.html</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002065 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002065">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0050890"/>
+        <obo:IAO_0000115>A cognitive process of balancing time spent in solitude and time spent socializing with others, influencing individual well-being.</obo:IAO_0000115>
+        <obo:IAO_0000589>solitude and social balance (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T14:22:28Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">solitude and social balance</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002065"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A cognitive process of balancing time spent in solitude and time spent socializing with others, influencing individual well-being.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://www.nature.com/articles/s41598-023-44507-7</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002066 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002066">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <obo:IAO_0000115>A personality trait characteristic associated with wariness and anxious reactivity in response to social novelty or perceived social evaluation.</obo:IAO_0000115>
+        <obo:IAO_0000589>shyness-sensitivity trait characteristic (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T14:23:46Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>shyness-sensitivity trait characteristic</rdfs:label>
+        <skos:prefLabel>shyness-sensitivity</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002066"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A personality trait characteristic associated with wariness and anxious reactivity in response to social novelty or perceived social evaluation.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://academic.oup.com/chidev/article/86/6/1848/8264178</obo:IAO_0000119>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC8124417/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002067 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002067">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004000"/>
+        <obo:IAO_0000115>A personality trait characteristic associated with a tendency to seek solitude for the enjoyment and meaningful personal benefits gained from spending time alone.</obo:IAO_0000115>
+        <obo:IAO_0000589>self-determined motivation for solitude trait characteristic (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T17:37:54Z</terms:created>
+        <terms:description>Self-determined or autonomous motivation for solitude is defined as being motivated to be alone for its benefits and enjoyment. It is an important predictor of solitary enjoyment.</terms:description>
+        <oboInOwl:hasExactSynonym>autonomous motivation for solitude</oboInOwl:hasExactSynonym>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">self-determined motivation for solitude trait characteristic</rdfs:label>
+        <skos:prefLabel>self-determined motivation for solitude</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002067"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A personality trait characteristic associated with a tendency to seek solitude for the enjoyment and meaningful personal benefits gained from spending time alone.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/</obo:IAO_0000119>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002067"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>Self-determined or autonomous motivation for solitude is defined as being motivated to be alone for its benefits and enjoyment. It is an important predictor of solitary enjoyment.</owl:annotatedTarget>
+        <terms:source>https://selfdeterminationtheory.org/wp-content/uploads/2023/12/2022_NguyenWeinsteinDeci_Solitude.pdf</terms:source>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002068 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002068">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002000"/>
+        <obo:IAO_0000115 xml:lang="en">A solitude process of deliberately choosing to be alone, during which an individual positively experiences being able to do what they want to do.</obo:IAO_0000115>
+        <obo:IAO_0000589>me-time (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-12T19:25:31Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label>me-time</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002068"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A solitude process of deliberately choosing to be alone, during which an individual positively experiences being able to do what they want to do.</owl:annotatedTarget>
+        <obo:IAO_0000119>Rodriguez, M., &amp; Campbell, S. W. (2025). From “isolation” to “me-time”: linguistic shifts enhance solitary experiences. Cognition and Emotion, 39(8), 1820–1840. https://doi.org/10.1080/02699931.2024.2445080</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002069 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002069">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002000"/>
+        <obo:IAO_0000115>A solitude process defined as an individual&apos;s pursuit of ultimate quiet, served as a required condition of silence to achieve internal focus and, therefore, meaningful solitude.</obo:IAO_0000115>
+        <obo:IAO_0000589>quiet-time (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-9625-1899"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-14T15:49:42Z</terms:created>
+        <terms:description>Sitting quietly in solitude leads to significant drops in both high-arousal positive (e.g., excited) and high arousal negative (e.g., anxious) affect, whereas low-arousal affects–both positive (e.g., calm) and negative (e.g., sad)–increase. Referred to as the deactivation effect, time spent in solitude dampens arousal levels and gives rise to low-arousal states such as relaxation, if positive, and loneliness, if negative.</terms:description>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">quiet-time</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002069"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A solitude process defined as an individual&apos;s pursuit of ultimate quiet, served as a required condition of silence to achieve internal focus and, therefore, meaningful solitude.</owl:annotatedTarget>
+        <obo:IAO_0000119>Weinstein N, Hansen H, Nguyen TV. Definitions of Solitude in Everyday Life. Pers Soc Psychol Bull. 2023 Dec;49(12):1663-1678. doi: 10.1177/01461672221115941. Epub 2022 Sep 3. PMID: 36062325; PMCID: PMC10637102.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/</obo:IAO_0000119>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002069"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>Sitting quietly in solitude leads to significant drops in both high-arousal positive (e.g., excited) and high arousal negative (e.g., anxious) affect, whereas low-arousal affects–both positive (e.g., calm) and negative (e.g., sad)–increase. Referred to as the deactivation effect, time spent in solitude dampens arousal levels and gives rise to low-arousal states such as relaxation, if positive, and loneliness, if negative.</owl:annotatedTarget>
+        <obo:IAO_0000119>Nguyen, T.-V. T. , Weinstein, N. , &amp; Deci, E. (2022). Alone with our thoughts: Investigation of autonomy supportive framing as a driver of enjoyment during quiet time in solitude. Collabra: Psychology, 8(1), 31629. 10.1525/collabra.31629
+https://centaur.reading.ac.uk/102790/1/collabra_2022_8_1_31629.pdf</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002075 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002075">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0007610"/>
+        <obo:IAO_0000115>A behavioral process of having limited friendship ties, lacking stable, close friendships, and being marginalized by peers.</obo:IAO_0000115>
+        <obo:IAO_0000589>peer isolation process (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-19T18:39:43Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">peer isolation process</rdfs:label>
+        <skos:prefLabel>peer isolation</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002075"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A behavioral process of having limited friendship ties, lacking stable, close friendships, and being marginalized by peers.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://journals.sagepub.com/doi/10.1177/0011128713501031</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002076 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002076">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002051"/>
+        <obo:IAO_0000115>An ostracism process which occurs as a coercive social contingency endangered by aggressive, oppositional behavior.</obo:IAO_0000115>
+        <obo:IAO_0000589>peer rejection process (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-19T18:48:55Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">peer rejection process</rdfs:label>
+        <skos:closeMatch>http://purl.obolibrary.org/obo/GSSO_003957</skos:closeMatch>
+        <skos:prefLabel>peer rejection</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002076"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An ostracism process which occurs as a coercive social contingency endangered by aggressive, oppositional behavior.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC4440840/</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002077 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002077">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002051"/>
+        <obo:IAO_0000115>An ostracism process in which an individual is left out of peers’ activities.</obo:IAO_0000115>
+        <obo:IAO_0000589>peer exclusion process (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-19T18:49:48Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">peer exclusion process</rdfs:label>
+        <skos:prefLabel>peer exclusion</skos:prefLabel>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002077"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An ostracism process in which an individual is left out of peers’ activities.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://psycnet.apa.org/fulltext/2006-02666-001.pdf</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PHASES_0002078 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PHASES_0002078">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/EMRO_0004013"/>
+        <obo:IAO_0000115>A physically socially isolated quality of an individual wherein lack of friendship is imposed by others rather than chosen by the individual.</obo:IAO_0000115>
+        <obo:IAO_0000589>friendlessness (PHASES)</obo:IAO_0000589>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0001-6906-5548"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-10-19T18:52:07Z</terms:created>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
+        <rdfs:label xml:lang="en">friendlessness</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002078"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A physically socially isolated quality of an individual wherein lack of friendship is imposed by others rather than chosen by the individual.</owl:annotatedTarget>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC11830404/</obo:IAO_0000119>
+    </owl:Axiom>
     
 
 
@@ -2172,7 +2708,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:24:11Z</terms:created>
         <terms:description>It states that personality develops across the lifespan through eight sequential psychosocial crises, where the successful resolution of each crisis fosters virtues (e.g., hope, fidelity, or, in later life, wisdom) and lays the foundation of success during the next crisis.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">ego integrity theory (Erikson)</rdfs:label>
+        <rdfs:label>ego integrity theory (Erikson)</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002007"/>
@@ -2200,7 +2736,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:contributor rdf:resource="https://orcid.org/0009-0002-7282-0836"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-26T21:26:30Z</terms:created>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
-        <rdfs:label xml:lang="en">self-transcendence theory</rdfs:label>
+        <rdfs:label>self-transcendence theory</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002008"/>
@@ -2328,7 +2864,7 @@ Each of the preceding factors are in principle common knowledge</skos:definition
         <terms:description>The convoy model of social relations describes how social relationships contribute to an individual’s health and well-being from a life course and lifespan perspective.</terms:description>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002010"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002012"/>
-        <rdfs:label xml:lang="en">social convoy model</rdfs:label>
+        <rdfs:label>social convoy model</rdfs:label>
     </rdf:Description>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/PHASES_0002006"/>

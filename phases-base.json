@@ -37,27 +37,42 @@
         "val" : "https://creativecommons.org/publicdomain/zero/1.0/"
       }, {
         "pred" : "http://purl.org/dc/terms/title",
-        "val" : "Promoting Health Aging through Semantic Enrichment of Solitude Research (PHASES) Ontology"
+        "val" : "Promoting Healthy Aging through Semantic Enrichment of Solitude Research (PHASES) Ontology"
       }, {
         "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
-        "val" : "2026-02-25"
+        "val" : "2026-12-17"
       } ],
-      "version" : "http://purl.obolibrary.org/obo/phases/releases/2026-02-25/phases-base.json"
+      "version" : "http://purl.obolibrary.org/obo/phases/releases/2026-12-17/phases-base.json"
     },
     "nodes" : [ {
       "id" : "http://humanbehaviourchange.org/ontology/BCIO_003000",
       "type" : "CLASS"
     }, {
-      "id" : "http://humanbehaviourchange.org/ontology/BCIO_006014",
-      "type" : "CLASS"
-    }, {
       "id" : "http://purl.obolibrary.org/obo/BFO_0000019",
       "type" : "CLASS"
     }, {
-      "id" : "http://purl.obolibrary.org/obo/BFO_0000020",
+      "id" : "http://purl.obolibrary.org/obo/EMRO_0000000",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/EMRO_0000002",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/EMRO_0004000",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/EMRO_0004013",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/EMRO_0004016",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/GO_0007610",
       "type" : "CLASS"
     }, {
       "id" : "http://purl.obolibrary.org/obo/GO_0008150",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/GO_0050890",
       "type" : "CLASS"
     }, {
       "id" : "http://purl.obolibrary.org/obo/IAO_0000030",
@@ -69,9 +84,6 @@
       "id" : "http://purl.obolibrary.org/obo/MFOEM_000006",
       "type" : "CLASS"
     }, {
-      "id" : "http://purl.obolibrary.org/obo/MF_0000033",
-      "type" : "CLASS"
-    }, {
       "id" : "http://purl.obolibrary.org/obo/MF_0000075",
       "type" : "CLASS"
     }, {
@@ -80,7 +92,13 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A behavior change intervention that uses life histories—written, oral, or both—to improve psychological well-being. The therapy is often used with older people."
+          "val" : "A behavior change intervention that uses life histories—written, oral, or both—to improve psychological well-being. The therapy is often used with older people.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://dictionary.apa.org/reminiscence-therapy"
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010" ],
         "basicPropertyValues" : [ {
@@ -100,7 +118,16 @@
           "val" : "2025-03-03T21:39:49+00:00"
         }, {
           "pred" : "http://purl.org/dc/terms/description",
-          "val" : "Reminiscence therapy is a psychosocial intervention for older adults, based on the concept that people review and reflect on significant personal past experiences to promote pleasure, better quality of life, and adaptability."
+          "val" : "Reminiscence therapy is a psychosocial intervention for older adults, based on the concept that people review and reflect on significant personal past experiences to promote pleasure, better quality of life, and adaptability.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "Westerhof GJ, Bohlmeijer E, Webster JD. Reminiscence and mental health: a review of recent progress in theory, research and interventions. Ageing Soc. (2010) 30:697–721. 10.1017/S0144686X09990328\n\nSyed Elias SM, Neville C, Scott T. The effectiveness of group reminiscence therapy for loneliness, anxiety and depression in older adults in long-term care: a systematic review. Geriatr Nurs. (2015) 36:372–80. 10.1016/j.gerinurse.05004"
+            } ]
+          }
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#closeMatch",
+          "val" : "http://snomed.info/id/228549005"
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "reminiscence therapy"
@@ -111,8 +138,14 @@
       "lbl" : "cognitive appraisal representational pattern quality",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "cognitive appraisal representational pattern quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -127,9 +160,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A cognitive representational pattern quality which consists of an evaluation of the relevance of some entity to another entity."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "appraisal quality"
@@ -140,8 +170,14 @@
       "lbl" : "self-appraisal representational pattern quality",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "self-appraisal representational pattern quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -156,9 +192,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A cognitive appraisal representational pattern quality consisting of an evaluation of the appraiser themselves."
         } ]
       }
     }, {
@@ -166,8 +199,14 @@
       "lbl" : "self-efficacy representational pattern quality",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A self-appraisal representational pattern quality consisting of an evaluation of the agent's capability to achieve objectives or satisfy desires."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "self-efficacy representational pattern quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -182,9 +221,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A self-appraisal representational pattern quality consisting of an evaluation of the agent's capability to achieve objectives or satisfy desires."
         } ]
       }
     }, {
@@ -192,8 +228,20 @@
       "lbl" : "psychological construct information content entity",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "An information content entity representing an abstract, unobservable, hypothetical entity inferred from postulated thoughts and observable behaviors, representing patterns of psychologically related phenomena.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://www.sciencedirect.com/science/article/pii/S0160289624000266"
+            } ]
+          }
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "psychological construct information content entity (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -218,8 +266,14 @@
       "lbl" : "psychoanalytic psychological identity construct information content entity",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "psychoanalytic psychological identity construct information content entity (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -234,9 +288,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A psychological construct in which it is hypothesized that human consciousness consists of the id, ego, and superego."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "psychoanalytic psychological identity construct"
@@ -247,8 +298,14 @@
       "lbl" : "performative identity quality",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A personal identity quality formed as a result of the agent's performative behaviors as influencing and influenced by the formation of one's psychological identity."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "performative identity quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -263,47 +320,21 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A personal identity quality formed as a result of the agent's performative behaviors as influencing and influenced by the formation of one's psychological identity."
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/PHASES_0000011",
-      "lbl" : "social withdrawal disposition",
-      "type" : "CLASS",
-      "meta" : {
-        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-6906-5548"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-9625-1899"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0002-1118-1738"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0009-0002-7282-0836"
-        }, {
-          "pred" : "http://purl.org/dc/terms/created",
-          "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mental disposition that, if realized, is realized in the consistent avoidance of social interactions with both familiar and unfamiliar peers due to psychological traits such as social fear or anxiety."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
-          "val" : "social withdrawal"
         } ]
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000012",
-      "lbl" : "self-transcendence disposition",
+      "lbl" : "self-transcendence",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A transcendence process that involves shifting one’s focus beyond the self toward broader existential, moral, or spiritual concerns, including care for others, connection with nature, or alignment with perceived universal values."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "self-transcendence (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -320,10 +351,13 @@
           "val" : "2025-06-14T22:20:08Z"
         }, {
           "pred" : "http://purl.org/dc/terms/description",
-          "val" : "Self-transcendence is a concept relevant to understanding how human beings attain or maintain well-being."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A transcendence disposition that, if realized, is realized in shifting one’s focus beyond the self toward broader existential, moral, or spiritual concerns, including care for others, connection with nature, or alignment with perceived universal values."
+          "val" : "Self-transcendence is a concept relevant to understanding how human beings attain or maintain well-being.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "https://www.ncbi.nlm.nih.gov/books/NBK585654/"
+            } ]
+          }
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "self-transcendence"
@@ -331,11 +365,17 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000021",
-      "lbl" : "elective solitude disposition",
+      "lbl" : "elective solitude",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A cognitive process of intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "elective solitude (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -350,9 +390,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mental disposition that, if realized, is realized in intentionally withdrawing from social interaction in order to pursue self-reflection, restoration, or personal goals."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "elective solitude"
@@ -360,11 +397,17 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000022",
-      "lbl" : "imposed solitude characteristic",
+      "lbl" : "imposed solitude trait characteristic",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A personality trait characteristic associated with being physically or socially alone due to external constraints or circumstances, and not by personal choice."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "imposed solitude trait characteristic (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -379,9 +422,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A characteristic of a person that is physically or socially alone due to external constraints or circumstances, and not by personal choice."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "imposed solitude"
@@ -389,11 +429,17 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000023",
-      "lbl" : "ambient sociability disposition",
+      "lbl" : "ambient sociability",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A cognitive process of retaining a sense of social presence without direct social engagement with others in a public or semi-public space."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "ambient sociability (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -408,9 +454,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mental disposition that is realized in retaining the sense of social presence without direct social engagement with others in a public or semi-public space."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "ambient sociability"
@@ -421,8 +464,14 @@
       "lbl" : "healthy aging process",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A biological process in which functional ability, emotional well-being, and social engagement are maintained in later life, relative to cultural and personal expectations."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "healthy aging process (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -439,10 +488,13 @@
           "val" : "2025-06-14T22:20:08Z"
         }, {
           "pred" : "http://purl.org/dc/terms/description",
-          "val" : "Healthy aging is the process of preserving and enhancing one’s independence, physical and mental well-being, and overall quality of life. It involves the mental, emotional, and cognitive wellness."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A biological process that is realized in maintaining functional ability, emotional well-being, and social engagement in later life, relative to cultural and personal expectations."
+          "val" : "Healthy aging is the process of preserving and enhancing one’s independence, physical and mental well-being, and overall quality of life. It involves the mental, emotional, and cognitive wellness.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "Basu, Tanisha & Sehar, Ujala & Malhotra, Keya & Culberson, John & Khan, Hafiz & Morton, Hallie & Orlov, Erika & Brownell, Malcolm & Reddy, P. Hemachandra. (2023). Healthy Brain Aging and Delayed Dementia in Texas Rural Elderly. Ageing Research Reviews. 91. 102047. 10.1016/j.arr.2023.102047"
+            } ]
+          }
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "healthy aging"
@@ -453,8 +505,14 @@
       "lbl" : "successful aging construct information content entity",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "successful aging construct information content entity (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -469,53 +527,24 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A psychological construct information content entity that describes achieving physical health, cognitive vitality, and continued involvement with life, as measured against individual and cultural standards of aging well."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "successful aging construct"
         } ]
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/PHASES_0000026",
-      "lbl" : "aloneliness disposition",
-      "type" : "CLASS",
-      "meta" : {
-        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-6906-5548"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-9625-1899"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0002-1118-1738"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0009-0002-7282-0836"
-        }, {
-          "pred" : "http://purl.org/dc/terms/created",
-          "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://purl.org/dc/terms/description",
-          "val" : "Aloneliness is conceptualized as the negative feelings that arise from the perception that one is not spending enough time alone."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mental disposition that, if realized, is realized in experiencing discomfort or distress due to a perceived lack of desired time alone."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
-          "val" : "aloneliness"
-        } ]
-      }
-    }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000027",
-      "lbl" : "social detachment disposition",
+      "lbl" : "social detachment",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A cognitive process of having reduced motivation to engage in or maintain social relationships, often without distress or social fear."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "social detachment (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -530,53 +559,31 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://purl.org/dc/terms/description",
-          "val" : "When a person socialy withdrawls, he or she retreats from interpersonal relationships, usually accompanied by an attitude of indifference, detachment, and aloofness. Social withdrawal is often associated with disorders such as schizophrenia, autism spectrum disorder, and depression."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mental disposition that, if realized, is realized in reduced motivation to engage in or maintain social relationships, often without distress or social fear."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "social detachment"
         } ]
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/PHASES_0000028",
-      "lbl" : "shyness behavior disposition",
-      "type" : "CLASS",
-      "meta" : {
-        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-6906-5548"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-9625-1899"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0002-1118-1738"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0009-0002-7282-0836"
-        }, {
-          "pred" : "http://purl.org/dc/terms/created",
-          "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mental disposition to social anxiety that, if realized, is realized in the inhibition of behavior during potential social interaction due to fear of negative evaluation."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
-          "val" : "shyness"
-        } ]
-      }
-    }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000029",
-      "lbl" : "solitude affinity disposition",
+      "lbl" : "solitude affinity",
       "type" : "CLASS",
       "meta" : {
+        "definition" : {
+          "val" : "A cognitive process characterized by seeking out and enjoying time spent alone for reflection, creativity, or restoration."
+        },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "affinity for aloneness"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "affinity for solitude"
+        } ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "solitude affinity (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -591,9 +598,6 @@
         }, {
           "pred" : "http://purl.org/dc/terms/created",
           "val" : "2025-06-14T22:20:08Z"
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mental disposition that, if realized, is realized in seeking out and enjoying time spent alone for reflection, creativity, or restoration."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
           "val" : "solitude affinity"
@@ -609,6 +613,9 @@
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "representational pattern quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -638,6 +645,9 @@
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "cognitive representational pattern quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -667,6 +677,9 @@
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "mental representational pattern quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -696,6 +709,9 @@
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "personal identity quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -728,6 +744,9 @@
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "narrative identity quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -754,6 +773,9 @@
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "ego identity quality (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -770,20 +792,32 @@
           "val" : "2025-06-14T22:20:08Z"
         }, {
           "pred" : "http://purl.org/dc/terms/description",
-          "val" : "Ego identity may also be understood as an adaptive accomplishment or achievement of the individual vis-a-vis his social environment. Specifically, it is the adaptation of the individual's special skills, capacities, and strengths to the prevailing role structure of the society in which he lives."
+          "val" : "Ego identity may also be understood as an adaptive accomplishment or achievement of the individual vis-a-vis his social environment. Specifically, it is the adaptation of the individual's special skills, capacities, and strengths to the prevailing role structure of the society in which he lives.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "Bourne E. The state of research on ego identity: A review and appraisal : Part I. J Youth Adolesc. 1978 Sep;7(3):223-51. doi: 10.1007/BF01537976. PMID: 24408808"
+            } ]
+          }
         } ]
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000042",
-      "lbl" : "anxious solitude construct information content entity",
+      "lbl" : "anxious withdrawal trait characteristic",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A psychological construct that is putatively about biologically-based dispositions to avoid others due to social fears and anxieties"
+          "val" : "A personality trait characteristic associated with a tendency to withdraw from social interactions due to social anxiety."
         },
         "comments" : [ "How are behavioral inhibition and anxious-solitude related to and distinct from solitude? (anxious-solitude, and behavioral inhibition are all constructs reflecting biologically-based dispositions to avoid others due to social fears and anxieties)" ],
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "anxious solitude"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "anxious withdrawal trait characteristic (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -800,7 +834,7 @@
           "val" : "2025-06-14T22:20:08Z"
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
-          "val" : "anxious solitude construct"
+          "val" : "anxious withdrawal"
         } ]
       }
     }, {
@@ -809,10 +843,19 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A directive information content entity that prescribes any of various established rules, methods, procedures, and practices which have been accepted as guides for social conduct over a relatively long period."
+          "val" : "A directive information content entity that prescribes any of various established rules, methods, procedures, and practices which have been accepted as guides for social conduct over a relatively long period.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://dictionary.apa.org/social-convention"
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "social convention directive information entity (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -839,16 +882,61 @@
         } ]
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/PHASES_0002000",
-      "lbl" : "solitude behavior disposition",
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0000050",
+      "lbl" : "transcendence",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A mental disposition that, if realized, is realized in being physical alone or in lacking social interactions, whether desired or not."
+          "val" : "A cognitive process of shifting goals, values, and attachments towards connections with past and future generations and of seeking coherence in one’s life narrative."
         },
-        "comments" : [ "Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie", "What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment." ],
-        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "transcendence (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0002-1118-1738"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0009-0002-7282-0836"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2025-06-14T22:20:08Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "transcendence"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002000",
+      "lbl" : "solitude process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An emotion process characterized by being physically alone or lacking social interaction, whether desired or not.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Oliveira, J., Guerra, S., Sousa, L., & Ribeiro, O. (2024). Solitude in old age: a scoping review of conceptualisations, associated factors and impacts. Aging & Mental Health, 29(2), 220–227. https://doi.org/10.1080/13607863.2024.2379408"
+            } ]
+          }
+        },
+        "comments" : [ "-Solitude is most often linked to low levels of loneliness and positive emotions when it is chosen solitude (due to enjoying solitude) and spent in active ways; people with a propensity to ruminate and those who choose solitude because they do not like being with others tend to suffer the most in solitude - Julie\n\n- What are the different motivations that explain why some seek solitude? Here there are so many overlapping terms (ie., unsociability, preference for solitude, avoidance, social anhedonia, affinity for solitude, affinity for aloneness, aversion to aloneness, autonomous solitude, not self-motivated solitude), but I have a recent study suggesting that the constructs tend to load into three larger factors: shyness, affinity for solitude, and social detachment." ],
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "aloneness"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "solitude process (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -870,14 +958,23 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0002001",
-      "lbl" : "gerotranscendence disposition",
+      "lbl" : "gerotranscendence",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A mental disposition borne by older adults such that, if realized, is realized in shifting in goals, values, and perspectives towards connections to past and future generations and in seeking coherence in one's life narrative."
+          "val" : "A cognitive process in which an older adult shifts their goals, values, and perspectives towards connections with past and future generations and seeks coherence in their life narrative.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://pmc.ncbi.nlm.nih.gov/articles/PMC10466938/"
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "gerotranscendence (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -898,44 +995,18 @@
         } ]
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/PHASES_0002002",
-      "lbl" : "social isolation behavior disposition",
-      "type" : "CLASS",
-      "meta" : {
-        "definition" : {
-          "val" : "Social alienation that, if realized, is realized in being physically alone and desiring not to be."
-        },
-        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-6906-5548"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0001-9625-1899"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0000-0002-1118-1738"
-        }, {
-          "pred" : "http://purl.org/dc/terms/contributor",
-          "val" : "https://orcid.org/0009-0002-7282-0836"
-        }, {
-          "pred" : "http://purl.org/dc/terms/created",
-          "val" : "2025-02-26T21:16:23+00:00"
-        }, {
-          "pred" : "http://purl.org/dc/terms/description",
-          "val" : "Social isolation ranges from the voluntary withdrawal from social interaction, where an individual chooses to disengage for personal or situational reasons to involuntary isolation, where separation from others is imposed externally or occurs against th eindividual's will."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
-          "val" : "social isolation"
-        } ]
-      }
-    }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0002003",
       "lbl" : "feeling of loneliness",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A subjective affective feeling of dissatisfaction with a lack of social interactions and relationships."
+          "val" : "A subjective affective feeling of dissatisfaction with a lack of social interactions and relationships.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Asher, S. R., Hymel, S., & Renshaw, P. D. (1984). Loneliness in children. Child development, 1456-1464."
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
@@ -952,7 +1023,13 @@
           "val" : "2025-02-05T17:58:33+00:00"
         }, {
           "pred" : "http://purl.org/dc/terms/description",
-          "val" : "Feeling of loneliness is a subjective and often distressing emotional state that arises from a perceived discrepancy between an individual’s desired and actual social relationships. It encompasses feelings of emptiness, abandonment, or disconnection, can develop over time, and is influenced by personal, social, and situational factors including identity, expectations, life events, and socio-economic conditions."
+          "val" : "Feeling of loneliness is a subjective and often distressing emotional state that arises from a perceived discrepancy between an individual’s desired and actual social relationships. It encompasses feelings of emptiness, abandonment, or disconnection, can develop over time, and is influenced by personal, social, and situational factors including identity, expectations, life events, and socio-economic conditions.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "Yanguas J, Pinazo-Henandis S, Tarazona-Santabalbina FJ. The complexity of loneliness. Acta Biomed. 2018 Jun 7;89(2):302-314. doi:10.23750/abm.v89i2.7404. PMID: 29957768; PMCID: PMC6179015."
+            } ]
+          }
         } ]
       }
     }, {
@@ -961,9 +1038,18 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "An information content entity that is a principle or body of interrelated principles that purports to explain or predict a number of interrelated phenomena."
+          "val" : "An information content entity that is a principle or body of interrelated principles that purports to explain or predict a number of interrelated phenomena.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://dictionary.apa.org/theory"
+            } ]
+          }
         },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "theory information content entity (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -989,10 +1075,19 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A theory that summarizes and explains mental and behavioral patterns within the context of society and culture."
+          "val" : "A theory that summarizes and explains mental and behavioral patterns within the context of society and culture.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://www.sciencedirect.com/topics/psychology/psychological-theory"
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "psychological theory (PHASES)"
+        }, {
           "pred" : "http://purl.org/dc/terms/contributor",
           "val" : "https://orcid.org/0000-0001-6906-5548"
         }, {
@@ -1015,7 +1110,13 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A psychological theory positing that social connections differ in levels of closeness and stability, where peripheral relationships are most vulnerable to change and termination, especially with increased age."
+          "val" : "A psychological theory positing that social connections differ in levels of closeness and stability, where peripheral relationships are most vulnerable to change and termination, especially with increased age.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Antonucci, T. C., Ajrouch, K. J., & Birditt, K. S. (2014). The convoy model: Explaining social relations from a multidisciplinary perspective. The Gerontologist, 54(1), 82-92."
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010", "http://purl.obolibrary.org/obo/PHASES_0002012" ],
         "basicPropertyValues" : [ {
@@ -1035,7 +1136,13 @@
           "val" : "2025-02-26T21:21:13+00:00"
         }, {
           "pred" : "http://purl.org/dc/terms/description",
-          "val" : "The convoy model of social relations describes how social relationships contribute to an individual’s health and well-being from a life course and lifespan perspective."
+          "val" : "The convoy model of social relations describes how social relationships contribute to an individual’s health and well-being from a life course and lifespan perspective.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "Laura M. Koehly, Jasmine A. Manalel, Interconnected social convoys: Understanding health and well-being through linked personal networks"
+            } ]
+          }
         } ]
       }
     }, {
@@ -1044,7 +1151,13 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A psychological theory that posits the acceptance of life as it has been lived, including acceptance of death, as the major driving psychological goal of older adults."
+          "val" : "A psychological theory that posits the acceptance of life as it has been lived, including acceptance of death, as the major driving psychological goal of older adults.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Erikson E.H. The Life Cycle Completed. Norton; New York, NY, USA: 1982."
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010" ],
         "basicPropertyValues" : [ {
@@ -1064,7 +1177,13 @@
           "val" : "2025-02-26T21:24:11Z"
         }, {
           "pred" : "http://purl.org/dc/terms/description",
-          "val" : "It states that personality develops across the lifespan through eight sequential psychosocial crises, where the successful resolution of each crisis fosters virtues (e.g., hope, fidelity, or, in later life, wisdom) and lays the foundation of success during the next crisis."
+          "val" : "It states that personality develops across the lifespan through eight sequential psychosocial crises, where the successful resolution of each crisis fosters virtues (e.g., hope, fidelity, or, in later life, wisdom) and lays the foundation of success during the next crisis.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "Van der Kaap-Deeder J, Vermote B, Waterschoot J, Soenens B, Morbée S, Vansteenkiste M. The role of ego integrity and despair in older adults' well-being during the COVID-19 crisis: the mediating role of need-based experiences."
+            } ]
+          }
         } ]
       }
     }, {
@@ -1073,7 +1192,13 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A psychological theory that posits self-transcendence as a mediating role between vulnerability and well-being, influenced by personal and contextual factors."
+          "val" : "A psychological theory that posits self-transcendence as a mediating role between vulnerability and well-being, influenced by personal and contextual factors.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Reed, P.G. (1991). Toward a nursing theory of self-transcendence: Deductive reformulation using developmental theories. Advances in Nursing Science, 13 (4), 64-77."
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002010" ],
         "basicPropertyValues" : [ {
@@ -1094,8 +1219,696 @@
         } ]
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050",
-      "type" : "CLASS"
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002050",
+      "lbl" : "hikikomori",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A social withdrawal process of staying at home for a long period without taking part in any social activities, such as attending school, working, or socializing with friends.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Kaneko, S. (2006). Japan’s ‘Socially Withdrawn Youths’ and Time Constraints in Japanese Society: Management and conceptualization of time in a support group for ‘hikikomori’: Management and conceptualization of time in a support group for ‘hikikomori’. Time & Society, 15(2-3), 233-249. https://doi.org/10.1177/0961463X06067034"
+            }, {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Teo AR, Gaw AC. Hikikomori, a Japanese culture-bound syndrome of social withdrawal?: A proposal for DSM-5. J Nerv Ment Dis. 2010 Jun;198(6):444-9. doi: 10.1097/NMD.0b013e3181e086b1. PMID: 20531124; PMCID: PMC4912003.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4912003/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "hikikomori (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T12:20:55Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#closeMatch",
+          "val" : "http://id.nlm.nih.gov/mesh/C000711527"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002051",
+      "lbl" : "ostracism process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A behavioral process in which an individual is rejected, ignored or excluded by a group.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Lei Y, Li M, Lin C, Zhang C, Yu Z. The effect of ostracism on social withdrawal behavior: the mediating role of self-esteem and the moderating role of rejection sensitivity. Front Psychol. 2024 Aug 6;15:1411697. doi: 10.3389/fpsyg.2024.1411697. PMID: 39171229; PMCID: PMC11337101.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11337101/#ref62"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "ostracism process (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T12:25:55Z"
+        }, {
+          "pred" : "http://purl.org/dc/terms/description",
+          "val" : "Ostracism, being ignored and excluded, causes social pain and threatens fundamental human needs of belonging, self-esteem, control, and meaningful existence.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "Ren, D., Wesselmann, E., & Williams, K. D. (2016). Evidence for Another Response to Ostracism: Solitude Seeking: Solitude Seeking. Social Psychological and Personality Science, 7(3), 204-212. https://doi.org/10.1177/1948550615616169"
+            } ]
+          }
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#closeMatch",
+          "val" : "http://id.nlm.nih.gov/mesh/D000091488"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002052",
+      "lbl" : "preference for solitude trait characteristic",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A personality trait characteristic associated with a tendency to seek solitude over others’ company, regardless of the reasons for wanting time alone.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "affinity for solitude"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "preference for solitude trait characteristic (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T12:28:54Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "preference for solitude"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002053",
+      "lbl" : "aversion for solitude trait characteristic",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A personality trait characteristic that consists of an aversion to spending time alone.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://www.sciencedirect.com/science/article/pii/S0191886909003183"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "aversion to aloneness"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "aversion for solitude trait characteristic (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T12:33:00Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "aversion for solitude"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002054",
+      "lbl" : "unsociability trait characteristic",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A personality trait characteristic that consists of a preference for solitude and solitary activities, driven by an intrinsic motivation to spend time alone because of its positive appeal, rather than social fear, social-evaluation concerns, sadness, lethargy, a need for privacy, or avoidance of unpleasant social circumstances.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://www.sciencedirect.com/science/article/pii/S0732118X17301800"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "unsociability trait characteristic (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T12:39:58Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "unsociability"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002056",
+      "lbl" : "belief about solitude",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A cognitive process that shapes how people experience loneliness, demonstrating how their mindset about solitude influences whether it feels isolating or restorative.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://isr.umich.edu/news-events/news-releases/the-loneliness-paradox-being-alone-may-not-be-so-bad/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "belief about solitude (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T12:45:35Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002057",
+      "lbl" : "positive solitude process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A solitude process in which individuals feel positively connected with themselves and are less influenced by the reality of their relationships or their expectations of others.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Fan Z, Shi X, Lu X, Zhang J, Li L. Impact of self-stigma of loneliness on psychological distress in older adults: mediation effect of relative deprivation and moderation effect of positive solitude. BMC Geriatr. 2025 May 3;25(1):309. doi: 10.1186/s12877-025-05904-x. PMID: 40319272; PMCID: PMC12049774.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12049774/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "positive solitude (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T12:47:25Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002058",
+      "lbl" : "complete solitude process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A solitude process of being both physically separated from others and inwardly focused.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Weinstein N, Hansen H, Nguyen TV. Definitions of Solitude in Everyday Life. Pers Soc Psychol Bull. 2023 Dec;49(12):1663-1678. doi: 10.1177/01461672221115941. Epub 2022 Sep 3. PMID: 36062325; PMCID: PMC10637102.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "complete solitude (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T13:04:00Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002061",
+      "lbl" : "solitary activity process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A behavioral process that include activities such as watching television, reading, and other hobbies that are often carried out alone.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://academic.oup.com/psychsocgerontology/article/75/7/1585/5398326?login=true"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "solo experience"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "solitary activity process (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T14:11:34Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002064",
+      "lbl" : "solitude skill",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A cognitive process of navigating the domain of solitude and benefiting from time alone, which may require specific psychological resources or abilities.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://psycnet.apa.org/fulltext/2022-13504-001.html"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "solitude skill (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T14:21:52Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002065",
+      "lbl" : "solitude and social balance",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A cognitive process of balancing time spent in solitude and time spent socializing with others, influencing individual well-being.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://www.nature.com/articles/s41598-023-44507-7"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "solitude and social balance (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T14:22:28Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002066",
+      "lbl" : "shyness-sensitivity trait characteristic",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A personality trait characteristic associated with wariness and anxious reactivity in response to social novelty or perceived social evaluation.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://academic.oup.com/chidev/article/86/6/1848/8264178"
+            }, {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://pmc.ncbi.nlm.nih.gov/articles/PMC8124417/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "shyness-sensitivity trait characteristic (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T14:23:46Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "shyness-sensitivity"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002067",
+      "lbl" : "self-determined motivation for solitude trait characteristic",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A personality trait characteristic associated with a tendency to seek solitude for the enjoyment and meaningful personal benefits gained from spending time alone.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://pmc.ncbi.nlm.nih.gov/articles/PMC9132342/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "autonomous motivation for solitude"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "self-determined motivation for solitude trait characteristic (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T17:37:54Z"
+        }, {
+          "pred" : "http://purl.org/dc/terms/description",
+          "val" : "Self-determined or autonomous motivation for solitude is defined as being motivated to be alone for its benefits and enjoyment. It is an important predictor of solitary enjoyment.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/terms/source",
+              "val" : "https://selfdeterminationtheory.org/wp-content/uploads/2023/12/2022_NguyenWeinsteinDeci_Solitude.pdf"
+            } ]
+          }
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "self-determined motivation for solitude"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002068",
+      "lbl" : "me-time",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A solitude process of deliberately choosing to be alone, during which an individual positively experiences being able to do what they want to do.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Rodriguez, M., & Campbell, S. W. (2025). From “isolation” to “me-time”: linguistic shifts enhance solitary experiences. Cognition and Emotion, 39(8), 1820–1840. https://doi.org/10.1080/02699931.2024.2445080"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "me-time (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-12T19:25:31Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002069",
+      "lbl" : "quiet-time",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A solitude process defined as an individual's pursuit of ultimate quiet, served as a required condition of silence to achieve internal focus and, therefore, meaningful solitude.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Weinstein N, Hansen H, Nguyen TV. Definitions of Solitude in Everyday Life. Pers Soc Psychol Bull. 2023 Dec;49(12):1663-1678. doi: 10.1177/01461672221115941. Epub 2022 Sep 3. PMID: 36062325; PMCID: PMC10637102.\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10637102/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "quiet-time (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-9625-1899"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-14T15:49:42Z"
+        }, {
+          "pred" : "http://purl.org/dc/terms/description",
+          "val" : "Sitting quietly in solitude leads to significant drops in both high-arousal positive (e.g., excited) and high arousal negative (e.g., anxious) affect, whereas low-arousal affects–both positive (e.g., calm) and negative (e.g., sad)–increase. Referred to as the deactivation effect, time spent in solitude dampens arousal levels and gives rise to low-arousal states such as relaxation, if positive, and loneliness, if negative.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "Nguyen, T.-V. T. , Weinstein, N. , & Deci, E. (2022). Alone with our thoughts: Investigation of autonomy supportive framing as a driver of enjoyment during quiet time in solitude. Collabra: Psychology, 8(1), 31629. 10.1525/collabra.31629\nhttps://centaur.reading.ac.uk/102790/1/collabra_2022_8_1_31629.pdf"
+            } ]
+          }
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002070",
+      "lbl" : "aloneliness process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An emotion response process in which negative feelings arise from the perception that one is not spending enough time alone.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://www.sciencedirect.com/science/article/pii/S0191886919303101#:~:text=The%20negative%20implications%20of%20solitude,to%20meet)%20their%20social%20needs."
+            } ]
+          }
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "http://purl.obolibrary.org/obo/PHASES_0002012"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "aloneliness process (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-16T16:37:37Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "aloneliness"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002075",
+      "lbl" : "peer isolation process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A behavioral process of having limited friendship ties, lacking stable, close friendships, and being marginalized by peers.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://journals.sagepub.com/doi/10.1177/0011128713501031"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "peer isolation process (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-19T18:39:43Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "peer isolation"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002076",
+      "lbl" : "peer rejection process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An ostracism process which occurs as a coercive social contingency endangered by aggressive, oppositional behavior.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://pmc.ncbi.nlm.nih.gov/articles/PMC4440840/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "peer rejection process (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-19T18:48:55Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#closeMatch",
+          "val" : "http://purl.obolibrary.org/obo/GSSO_003957"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "peer rejection"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002077",
+      "lbl" : "peer exclusion process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An ostracism process in which an individual is left out of peers’ activities.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://psycnet.apa.org/fulltext/2006-02666-001.pdf"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "peer exclusion process (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-19T18:49:48Z"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "val" : "peer exclusion"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002078",
+      "lbl" : "friendlessness",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A physically socially isolated quality of an individual wherein lack of friendship is imposed by others rather than chosen by the individual.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://pmc.ncbi.nlm.nih.gov/articles/PMC11830404/"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/PHASES_0002012" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "friendlessness (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-10-19T18:52:07Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002079",
+      "lbl" : "enjoyment of solitude",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An emotional experience of finding pleasure in spending time alone.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://onlinelibrary.wiley.com/doi/10.1111/jopy.12914"
+            } ]
+          }
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "enjoyment of solitude (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-11-18T15:22:32Z"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/PHASES_0002080",
+      "lbl" : "peer victimization process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A behavioral process in which one or more peers repeatedly and systematically abuse their power over a period of time, with the deliberate intention of causing injury or discomfort to another individual.",
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+              "val" : "https://www.sciencedirect.com/science/article/pii/S1359178917302732"
+            } ]
+          }
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000589",
+          "val" : "peer victimization process (PHASES)"
+        }, {
+          "pred" : "http://purl.org/dc/terms/contributor",
+          "val" : "https://orcid.org/0000-0001-6906-5548"
+        }, {
+          "pred" : "http://purl.org/dc/terms/created",
+          "val" : "2026-11-18T15:24:34Z"
+        } ]
+      }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PHASES_0000016",
       "lbl" : "Self-Transcendence Scale",
@@ -1265,7 +2078,15 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0000118",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
       "id" : "http://purl.obolibrary.org/obo/IAO_0000119",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0000589",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
@@ -1332,11 +2153,23 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
+      "id" : "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
       "id" : "http://www.geneontology.org/formats/oboInOwl#inSubset",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://www.w3.org/2004/02/skos/core#altLabel",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.w3.org/2004/02/skos/core#closeMatch",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
@@ -1377,25 +2210,21 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/PHASES_0000036"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/PHASES_0000011",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
-    }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000012",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/phases.owl/PHASES_0000050"
+      "obj" : "http://purl.obolibrary.org/obo/PHASES_0000050"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000021",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000022",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/BFO_0000020"
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004000"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000023",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000024",
       "pred" : "is_a",
@@ -1405,21 +2234,13 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/PHASES_0000008"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/PHASES_0000026",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
-    }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000027",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/PHASES_0000028",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000029",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000030",
       "pred" : "is_a",
@@ -1447,23 +2268,23 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000042",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/PHASES_0000008"
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004000"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0000046",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000033"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0000050",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0002000",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0000000"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0002001",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/MF_0000033"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002002",
-      "pred" : "is_a",
-      "obj" : "http://humanbehaviourchange.org/ontology/BCIO_006014"
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0002003",
       "pred" : "is_a",
@@ -1488,6 +2309,94 @@
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0002008",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/PHASES_0002005"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002050",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004016"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002051",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0007610"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002052",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002053",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002054",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002056",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002057",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/PHASES_0002000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002058",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/PHASES_0002000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002061",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0007610"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002064",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002065",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0050890"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002066",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002067",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002068",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/PHASES_0002000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002069",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/PHASES_0002000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002070",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0000000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002075",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0007610"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002076",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/PHASES_0002051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002077",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/PHASES_0002051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002078",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0004013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002079",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/EMRO_0000002"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/PHASES_0002080",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0007610"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/PHASES_0002006",
       "pred" : "type",
